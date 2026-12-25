@@ -85,7 +85,7 @@
 居家办公|working from home/work from home/remote work/telework
 劳动份额|labor share/labour share/labor's share/factor shares
 女性就业|female labor/female labour/women's labor/women's employment/maternal employment/female employment/women's work
-在职培训|job training/on-the-job training/training/apprenticeship
+在职培训|job training/on-the-job training/worker training/training program/training programs/vocational training/apprenticeship/apprenticeships
 #家庭、健康与教育
 性别|gender/women/female
 种族|race/racial/black/blacks/white/minority/minorities

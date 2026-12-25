@@ -58,5 +58,5 @@ for f in sorted(os.listdir(R+'/data/cities')):
 # 作者人数与题目里的国家
 au=tab('auths.tsv') or {};na=defaultdict(list)
 for p in P:
-    if p in au: na[D[p]].append(len([x for x in re.split(r',| and |;',' '.join(au[p][0])) if x.strip()]))
+    if p in au: na[D[p]].append(len(au[p]))
 json.dump(dict(time=str(datetime.date.today()),Y=Y,N=[N[y] for y in Y],NA=[NA[y] for y in Y],last=max(P,key=lambda p:int(p[1:])),G=G,I=I,au={y:[len(v),sum(v),sum(x==1 for x in v),sum(x>=4 for x in v)] for y,v in na.items()}),open(R+'/data/nber.json','w'),ensure_ascii=False,separators=(',',':'))
