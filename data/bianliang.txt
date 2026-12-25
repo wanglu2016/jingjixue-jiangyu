@@ -1,0 +1,104 @@
+#宏观
+经济增长|economic growth|gdp growth|output growth|growth rate|per capita income|gdp per capita|economic development|long-run growth
+产出|\boutput\b|\bgdp\b|economic activity|aggregate output|real activity
+通货膨胀|inflation|price level|disinflation
+失业|unemployment(?! (insurance|benefit))|joblessness|job loss|displacement
+消费|consumption(?! tax)|consumer spending|household spending
+投资|\binvestment(?!s? funds)|capital expenditure|capital formation
+储蓄|saving(?!s? (glut|bank|and loan))|savings rate
+利率|interest rate|bond yield|yields|borrowing cost
+货币政策|monetary policy|monetary tightening|monetary easing|monetary shock|federal funds|quantitative easing|asset purchases|forward guidance
+财政支出|government spending|fiscal stimulus|fiscal polic|public spending|fiscal expansion|government expenditure|public expenditure
+政府债务|public debt|government debt|sovereign debt|budget deficit|fiscal deficit|sovereign default|sovereign risk
+商业周期|business cycle|recession|economic downturn|great depression
+不确定性|uncertainty
+福利|\bwelfare\b(?! (reform|benefit|program|state|recipient))|consumer surplus|deadweight
+收入与财富|\bincomes?\b(?!.*(inequal|distribut|tax|transfer|per capita|labor|labour|support))|\bwealth\b(?!.*(inequal|concentrat|tax|housing))
+预期|expectations
+油价与能源价格|oil price|energy price|gasoline price|oil shock|oil supply
+生产率|productivity|\btfp\b
+#金融
+银行信贷|bank lending|credit supply|bank credit|loan supply|access to credit|credit availability|bank loans|lending
+银行健康|bank capital|bank failure|bank run|bank risk|bank health|bank leverage|capital requirements|bank competition
+金融危机|financial crisis|financial crises|banking crisis|banking crises|currency crisis|currency crises|debt crisis|crash
+金融发展|financial development|financial deepening|financial liberalization|financial integration|financial access|financial inclusion
+股价与回报|stock return|stock price|equity return|expected return|share price|asset price|stock market|equity price|abnormal return|equity premium|risk premi
+杠杆与负债|leverage|corporate debt|household debt|indebtedness|debt overhang
+流动性|liquidity
+房价|house price|housing price|home price|housing wealth|housing value|property value|housing market|land price|rents?\b
+资金约束|credit constraint|financial constraint|borrowing constraint|liquidity constraint|financial friction|collateral|financing constraint
+汇率|exchange rate|depreciation|appreciation|devaluation|currency risk
+资本流动|capital flow|capital inflow|capital account|capital control|current account|foreign capital|portfolio flow
+#贸易与产业
+贸易开放|trade liberali[sz]ation|trade openness|free trade|trade agreement|globali[sz]ation|trade integration|market access|trade polic
+进出口|offshoring|outsourcing|\bexports?\b|\bimports?\b|trade flows|bilateral trade|trade volume|international trade|exporting
+关税|tariff
+外商投资|\bfdi\b|foreign direct investment|multinational|foreign ownership|foreign firms
+竞争|competition|market concentration|entry of|market entry
+市场势力与加价|market power|markup|monopol|monopson|collusion|cartel
+价格|\bprices?\b(?!.*(stock|asset|house|housing|home|oil|energy|equity))
+创新与专利|innovation|patent|r&d|research and development|inventi
+新技术|technolog|automation|robot|computer|\bict\b|artificial intelligence|\bai\b|internet|broadband|digital
+并购|merger|acquisition|takeover|vertical integration
+企业绩效|firm performance|firm value|profitab|\bprofits?\b|firm growth|firm survival|firm size|sales growth
+创业|entrepreneur|start-?ups?\b|new firm|self-employment|business formation|firm entry
+管理与治理|management|corporate governance|\bceo|executive|board|shareholder
+管制|regulation|deregulation|licensing|antitrust
+基础设施|infrastructure|railroad|railway|highway|roads?\b|electrification|transport
+城市与集聚|agglomeration|urbani[sz]ation|city size|\bcity\b|cities|density
+#劳动
+工资|\bwages?\b|earnings(?! (announcement|management|per share))|labor income|labour income
+就业|(?<!un)(?<!self-)employment|labor demand|labour demand|job creation|hiring|jobs\b
+劳动供给|labor supply|labour supply|labor force participation|labour force participation|hours worked|work hours
+最低工资|minimum wage
+工会|union(?!.*(monetary|currency|european|customs))
+移民|immigra|migra|refugee
+不平等|inequality|income distribution|wage gap|top income|wage dispersion|wealth concentration|polari[sz]ation of (jobs|employment)
+贫困|poverty|\bpoor\b|low-income|deprivation
+教育|education(?!al (outcomes|achievement))|schooling|college (education|enrol|attend|graduat|degree|major|quality|admission)|school attendance|enrol|human capital|educational attainment|graduation
+学习成绩|test scores?|student achievement|academic|student performance|student outcomes|educational outcomes|cognitive|learning outcomes
+退休与养老金|retirement|pension|social security
+失业保险|unemployment insurance|unemployment benefit
+#人与家庭
+健康|\bhealth\b(?!.*(insurance|care))|health outcomes|birth weight|disease|obesity|malaria|illness|disability|nutrition
+死亡率|mortality|life expectancy|deaths?\b|survival|longevity
+心理与幸福|mental health|depress(?!ion era)|happiness|life satisfaction|well-?being|stress|suicide
+医疗保险|health insurance|medicaid|medicare|insurance coverage
+医疗服务|health care|healthcare|hospital|physician|medical|treatment intensity|drug
+生育|fertility|birth rate|childbearing|contracepti|abortion|number of children
+婚姻与家庭|marriage|divorce|marital|family structure|household structure|single parent
+性别平等|gender|women's|female|sexism
+种族与歧视|racial|\brace\b|discrimination|segregation|black
+童年环境|early childhood|childhood|parental|neighborhood|in utero|preschool|head start|family background
+疫情|covid|pandemic|lockdown|epidemic|influenza|social distancing
+犯罪|crime|violen|incarceration|police|policing|homicide
+烟酒药物|smoking|tobacco|alcohol|cigarette|opioid|drinking|marijuana
+现金与福利|cash transfer|welfare (reform|benefit|program)|food stamp|\beitc\b|earned income tax credit|safety net|transfers
+#国家与制度
+税收|\btax(?!.*(evasion|avoidance|haven))|taxation
+逃税避税|tax evasion|tax avoidance|profit shifting|tax haven|tax compliance
+制度与产权|institutions|institutional|property right|rule of law|legal origin|investor protection|contract enforcement|land titl
+民主与选举|democra|election|electoral|voter|voting|suffrage|vote share|turnout
+政治立场|populis|political polari|ideolog|partisan|political preference|political support|redistributi
+腐败|corrupt|bribe
+冲突与战争|civil war|conflict|\bwars?\b|world war|terroris|unrest
+殖民与历史|colonial|slave|historical|missionar
+分权与地方政府|decentrali[sz]ation|local government|federalism|fiscal capacity|state capacity
+援助与贷款|foreign aid|development aid|microfinance|microcredit|\bimf\b|world bank
+信任与规范|\btrust\b|social capital|social norm|cultur|religio|norms
+媒体与信息|media|newspaper|television|news\b|information (provision|disclosure|campaign|treatment|intervention)|advertis
+#心
+风险态度|risk aversion|risk prefer|risk-taking|risk taking|risk attitude|risk tolerance
+信念与偏误|belief|overconfiden|memory|biases?\b|misperception|attention|heuristic
+自控与默认|self-control|present bias|default|patience|time preference|nudge|reminder|procrastinat
+合作与公平|cooperat|fairness|altruis|reciproc|prosocial|charit|generosity
+激励|incentive|performance pay|bonus|tournament
+#天与地
+气温与天气|temperature|weather|rainfall|heat|drought|precipitation
+气候变化|climate change|global warming|climate polic|climate risk
+空气污染|pollution|air quality|particulate|smog
+碳排放|carbon|emission|greenhouse
+自然灾害|disaster|hurricane|earthquake|flood
+农业产出|agricultur|crop|farm|harvest|food price
+人口年龄|aging|ageing|population growth|demographic|population size|life-?cycle|\bage\b
+自然资源|natural resource|\boil (wealth|discover|revenue)|mining|resource boom|commodity price

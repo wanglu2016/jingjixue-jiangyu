@@ -1,0 +1,12 @@
+价值从哪里来|从鞋的两种用法，到剪刀的两片刀刃。一道题答了两千二百年。|useex,justp,diamond,labval,marxsur,gossen,marg,scissors,ordin
+市场靠得住吗|斯密说靠得住。后来的人一条一条写下“除非”。|hand,pigou,welf,prison,coase,lemons,smd,incomplc,mechd
+要不要有人先花钱|萨伊说不必，凯恩斯说必须。双方轮流坐庄，每次危机换一次庄。|say,sismo,keynes,phill,fried,kydrec,lucasc,rbc,sticky,nkm,hank,infl22
+没有市场能不能算账|一场辩了一百年的官司，被告先换了制度，又换了机器。|marxplan,barone,mises,lange,hayekr,hayekp,kantor,kornai,shuangg,cybers
+股价是对的吗|两个互相反对的人，同一年领了同一个奖。|bachel,graham,emh,grossst,shillv,ff3,momen,limarb,dotcom,facto,aifin
+自由贸易对谁好|对国家好，这没人争。争的是国家里的哪些人。|merc,humef,ricardo,list,stolp,krugt,strat,melitz,chinash,tariff18,tarif25
+最低工资杀不杀饭碗|课本上只有一条线，新泽西的汉堡店里有另一条。|mpl,monops,did,cardk,monocomp,credib
+怎样证明是它造成的|从一杯奶茶，到两个州的边界，再到推倒重算。|fishr,iv,simeq,rubin,lalonde,did,natexp,late,rdd,rctp,credib,pubb,twfe
+人口会不会吃光一切|马尔萨斯输了两百年，每一代都有人替他翻案。|malth,ironl,marxacc,solow,limits,simbet,romer,unified,gordon,bloomi
+穷国为什么穷|缺钱、缺地理、缺制度，还是缺一次次小小的试验？|rosen,prebis,lewis,gersch,sachsg,ajr,nunn,rctp,aid,misall,persist
+一条河该归谁管|税、产权、官府，还是村里人自己？|gordfi,pigou,hardin,coase,dales,weitz,ostrom,scc
+差距会自己缩小吗|库兹涅茨说会，皮凯蒂翻完三百年的账说不会。|ricarent,marxsur,paretol,kuznets,rawls,nozick,mirr,sbtcdeb,piketty,mobil,wtax

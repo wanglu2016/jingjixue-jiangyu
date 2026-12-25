@@ -1,0 +1,12 @@
+jia|人人都是价格的接受者|没有谁大到能左右价格。|1838|cournot,moncost,monocomp,bertr,dixitst,markupr,monops,twoside|welf,hand,arrowd,mpl,hayekp
+xin|买卖双方知道得一样多|车况、病情、努力，都写在脸上。|1970|lemons,signal,rothst,stigcred,moralh,holmp,diamd,peck|welf,hand,arrowd,mm,mpl,ricequ
+wai|后果全由自己承担|没有烟囱，也没有传染。|1920|pigou,hardin,dales,dice,ostrom,psych,scc|welf,hand
+gong|东西一人用了，别人就用不成|没有灯塔，没有国防，没有想法。|1954|samuelpg,olson,romer,arrowinn,tiebout|welf,hand,solow
+li|人算得清，也管得住自己|偏好前后一致，从不后悔。|1955|simon,allais,prosp,mental,hyper,nudge,rinat,ultim|welf,hand,emh,eu,modig,ricequ,hallc
+jiao|讨价还价不花力气|找人、签约、打官司，都不要钱。|1937|coasef,coase,willia,incomplc,north,search|coase2,welf,walras
+jgl|价格和工资随时会动|卖不掉就降价，没有剩下的。|1936|keynes,sticky,nkm,phill,dornb,debtd|say,walras,rbc,ricequ,neut
+shou|规模大小都一样划算|两个小厂抵一个大厂，做多做少，成本不变。|1977|gvcfac,dixitst,krugt,krugg,lockin,network,rosen,melitz|welf,arrowd,ricardo,solow
+sui|没有税，公司也不会破产|钱从左口袋到右口袋，一分不少。|1958|trade,laffer,ramseyt,mirr,saezt,taxhav,tbtf|mm,ricequ
+quan|什么风险都能买到保险|每种可能的天气，都有一张能买卖的票。|1953|eqprem,aiyag,hank,finacc,limarb,minsky,moneys|arrowd,welf,mm,emh,neut,hallc,rbc
+yi|人人都像同一个人|只要研究一个代表就够了。|1974|smd,arrow,condor,stolp,schelt,aiyag,melitz,sbtcdeb|rbc,ricequ,repag
+yun|货物搬家不要钱|没有海洋、山脉和关税。|1826|thunen,gravity,krugg,eatonk,rail,alonso,quants|ppp,ricardo
