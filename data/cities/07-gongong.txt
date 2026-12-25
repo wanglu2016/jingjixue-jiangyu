@@ -1,0 +1,23 @@
+smithtax|税收四原则|1776|亚当·斯密|典|理||||公平、确定、方便、省事。两百多年来税法越写越厚，好坏还是用这四条衡量。|
+tariffshui|两税法|780|杨炎|古|策|qingzhong|||不再按人头，改按财产多少，一年分夏秋两次收。“量出以制入”，比西方讲预算早得多。|
+ricequ|李嘉图等价|1974|李嘉图、巴罗|芝|模|modig,muth|keynes||政府借钱给你发红包，你知道将来要加税还，就把它存起来了。李嘉图提过，又说人没这么精明。|ricardian equivalence/government debt/public debt
+pigou|庇古税|1920|庇古|新|理|marg|hand||火车溅出的火星烧了路边的林子，铁路公司不用付账。那就让它付，按它造成的损害收税。|externality/externalities/pigouvian/pigovian
+ramseyt|拉姆齐税|1927|拉姆齐|新|模|elastic,pigou||数|要收够一笔钱又少伤元气，就对那些非买不可的东西多收。有效率，可是恰好压在穷人身上。|optimal taxation/optimal tax/commodity tax
+wagner|瓦格纳定律|1883|瓦格纳|制|律|||政|国家越富，政府花的份额越大。1870年富国的政府开支约占一成，今天四成上下。|government size/size of government/government spending
+samuelpg|公共品|1954|萨缪尔森|新|模|pigou,pareto||数|灯塔的光，多一条船看并不会变暗，也没法只照付了钱的船。人人等着别人出钱，于是没人出。|public good/public goods/free riding/free-riding
+arrow|阿罗不可能定理|1951|阿罗|论|模|condor,ordin||数,>政,>哲|只要选项有三个以上，就没有一种投票法能同时满足几条很平常的公平要求，除非有个独裁者。|social choice/impossibility theorem
+condor|投票悖论|1785|孔多塞|古|争|||数,政|甲胜乙，乙胜丙，丙又胜甲。每个人都不糊涂，合在一起却转圈。|voting paradox/voting rule/majority rule
+harbtri|哈伯格三角|1954|哈伯格|芝|法|surplus,ramseyt|||税和垄断造成的白白损失，画出来是一个小三角形。他一算，垄断的损失只有国民收入的千分之一，引来大吵。|deadweight loss/excess burden/marginal cost of public funds
+downs|理性的无知|1957|唐斯|芝|理|hotel,arrow||>政|你那一票决定结果的机会几乎是零，所以花时间研究候选人不划算。那人们为什么还去投票？|voter turnout/voting/median voter/voter/voters
+buchan|公共选择|1962|布坎南、塔洛克|芝|理|downs,smithtax|pigou|>政|别一讲市场就是自私，一讲政府就是无私。官员和选民也是同一种人，把他们也放进模型里。|public choice/political economy/rent seeking/rent-seeking
+olson|集体行动的逻辑|1965|奥尔森|制|理|samuelpg||>政|几个糖厂每家能多赚几百万，就会去游说；上亿人每人多付几块钱，没人去吵。所以小集团总是赢。|collective action/special interest/special interests
+tiebout|用脚投票|1956|蒂布特|芝|理|samuelpg|||学校不好就搬家。市镇像商店一样摆着不同的税和服务，居民来回挑，公共品也有了市场。|tiebout/fiscal federalism/decentralization/local public goods
+mirr|最优所得税|1971|米尔利斯|论|模|ramseyt,vickrey,moralh||数|政府看不见谁能干，只看得见谁赚得多。税太重，能干的会装作不能干。他本想证明高税率，算出来却不高。|optimal income tax/optimal income taxation/nonlinear taxation
+laffer|拉弗曲线|1974|拉弗|芝|争|khald|||税率为零收不到钱，税率百分之百也收不到。道理没错，争的是我们现在站在山的哪一边。|laffer curve/tax revenue
+saezt|应税收入弹性|2001|赛斯、格鲁伯、费尔德斯坦|证|法|mirr,elastic|||加税以后，富人申报的收入会缩多少？只要这一个数和收入的分布，就能算出最高税率该定多少。|taxable income elasticity/taxable income/top tax rates/top marginal
+bunch|税表拐点上的扎堆|2010|赛斯、克莱文等|证|法|saezt,elastic||统|税率跳档的那个数字前面，总有一大堆人刚好停在门口。人怎样躲税，图上一眼看得见。|bunching/tax avoidance/tax evasion
+hendr|公共资金的边际价值|2020|亨德伦、施普龙-凯泽|证|法|harbtri,chett,heckc|||把美国一百三十三项政策放在同一把尺子上量：给穷孩子花的钱，有些会自己挣回来。|marginal value of public funds/welfare program/transfer program
+taxhav|避税天堂|2015|祖克曼|证|律|bunch,moncost,tiebout||法|全世界家庭的金融财富约有百分之八藏在避税地；跨国公司四成左右的海外利润，账面上落在那里。|tax haven/tax havens/offshore/profit shifting
+wtax|财富税之争|2019|赛斯、祖克曼、萨默斯等|证|争|piketty,taxhav,george|mirr|政|对最富的人每年收百分之二，能收上多少？一派说很多，一派说钱会跑掉、估价吵不清。欧洲多数国家收过又停了。|wealth tax/wealth taxation/estate tax
+medvot|中位选民|1948|布莱克|论|模|condor,hotel||政|意见若能排成一条线，赢的总是正中间那个人的主张。所以两党越来越像，至少理论上如此。|median voter
+polar|政治极化|2010|根茨科、夏皮罗等|证|律|downs,medvot||政,计|报纸偏左偏右，多半是跟着读者走的。至于社交网站是不是让人更极端，实验的结果比传说温和。|polarization/media bias/newspapers/populism

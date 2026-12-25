@@ -1,0 +1,20 @@
+gibbon|小农与兼并|-110|董仲舒|古|理|||政|富者田连阡陌，贫者无立锥之地。他劝汉武帝“限民名田”，给私人占地设个上限。这句话后来被每个朝代的末年引用。|
+yitiao|一条鞭法|1581|张居正|古|策|tariffshui,baochao|||田赋、差役、杂税并成一笔，一律交银子。于是美洲和日本的银矿，与中国农民的税单连在了一起。|
+pomer|大分流|2000|彭慕兰|制|争|gersch,marxw,needham|weberpe||1750年的江南和英格兰，日子过得差不多。英国后来跑出去，是因为煤挖得着，又有美洲的地可用。这个“差不多”，后来被许多人往下改。|great divergence/divergence
+needham|李约瑟之问|1954|李约瑟|制|争|weberpe||史|火药、罗盘、印刷都先出在中国，为什么工业革命不在这里？有人答是科举，有人答是煤，有人说这个问题本身问错了。|
+maddis|两千年的账本|1995|麦迪森|制|法|gdp||史|罗马人一年花多少，宋朝人一年花多少，他一格一格地填。古代的数字多半是有根据的猜测。他算：1820年，中国占全世界产出的三分之一。|historical national accounts/very long run/historical gdp
+fogel|铁路没那么要紧|1964|福格尔|芝|争|resid,surplus|rostow|史|没有铁路，美国会怎样？他挖了一套纸上的运河，算出来1890年只少了不到百分之三的收入。用反事实写历史，从此开始。|counterfactual history/cliometrics
+fogels|奴隶制的利润|1974|福格尔、恩格尔曼|芝|争|fogel,humcap,becrime|marxw|史|种植园很赚钱，不会自己垮掉。这个结论惹出十年的争吵：说它有利可图，不等于说它情有可原。|slavery/plantation
+northw|光荣革命与国债|1989|诺斯、温加斯特|制|律|rules,coase,buchan|marxw|政|国王被议会绑住手脚以后，反而借得到更多的钱，利息也降了一半以上。能赖账的人，没人敢借给他。|glorious revolution/constraints on the executive/fiscal capacity/state capacity
+clark|走出马尔萨斯|2007|克拉克|制|争|malth,unified|north|史,生|从1200到1800年，英国工人的工资绕了一大圈又回到原地，之后直线上升。|preindustrial/pre-industrial/real wages in/industrial revolution
+allen|昂贵的工人，便宜的煤|2009|艾伦|制|理|pomer,schump||史|珍妮纺纱机为什么在英国发明？因为只有那里，人贵得值得用机器替，煤便宜得烧得起。|directed technical change/directed technological change/factor prices/energy transition
+mokyr|启蒙的经济|2002|莫基尔|制|理|gersch,romer,needham||史|工匠会做，学者会想，两拨人开始通信、读同一本杂志，发明就不再是一阵一阵的。2025年得奖。|useful knowledge/scientific knowledge/history of technology/enlightenment
+domar|农奴制的谜题|1970|多马|制|模|ricarent,roy,olson||史|地多人少时，本来该是工人值钱，结果东欧恰恰在那时把农民绑在了地上。自由农民、不干活的地主、多余的土地，三样不能并存。|serfdom/coerced labor/forced labor/coercion
+brennr|黑死病之后|1976|布伦纳、佩特森等|马|争|malth,marxw|malth|史|三个人里死了一个，活下来的工钱涨了一倍。英国农民因此松了绑，东欧农民反被捆得更紧。同一场瘟疫，两种结局。|black death/plague
+gshen|银本位与大萧条|1989|弗里德曼、罗斯基等|制|争|friedsw,gresh|friedsw|史|全世界通缩，唯独用银子的中国躲过头几年；1934年美国高价收银，白银哗哗外流。这次冲击有多重，两派算法不同。|silver standard
+eicheng|金本位的枷锁|1992|艾肯格林、特明|凯|律|humef,friedsw,keynes,mundell||史|谁先扔掉黄金，谁先走出大萧条。英国1931年，美国1933年，法国死撑到1936年，也最惨。|gold standard/interwar
+grandb|大缓和|2002|斯托克、沃森、伯南克|凯|争|taylor,var,inflt|||1984年以后，经济忽然平稳了。是政策变好，是仓库管得好，还是单纯运气好？六年后，运气用完了。|great moderation/macroeconomic volatility
+greatrec|大衰退|2008|各国政府|凯|争|minsky,friedsw|rbc||从一家投行倒闭到全球贸易跌掉一成多，只用了几个月。课本里没有银行，于是全部重写。|great recession/global financial crisis/2008 financial crisis/financial crisis of
+trainh|历史的数字化|2013|唐纳森、阿布拉米茨基等|证|法|fogel,galton2||史,计|几千万张人口普查表扫描成数据，把兄弟、父子一家家连起来。历史不再只有名人。|census/linked data/historical data/archival
+warec|战争与和平的代价|1919|凯恩斯|凯|争|||政|他辞了代表团，写书说：要德国赔它赔不起的钱，下一场复仇将无情地来到。二十年后，来了。|reparations/war/wars/world war
+persist|持久性的争议|2020|凯利（摩根）、沃斯等|证|争|nunn,ajr,pubb|nunn|史,地|几百年前的事影响今天，这类文章许多用的地图有个毛病：邻近的地方本来就像。换成随机的噪声，也常常“显著”。|persistence

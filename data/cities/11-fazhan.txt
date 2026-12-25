@@ -1,0 +1,22 @@
+rosen|大推动|1943|罗森斯坦–罗丹|凯|理|gvcfac|||一家鞋厂开不下去，因为工人不会把工钱都买鞋。一百家厂同时开，就互相买得起了。|big push/poverty trap/poverty traps
+prebis|中心与外围|1950|普雷维什、辛格|制|理|marxw|ricardo||卖咖啡买机器的国家，发现咖啡越来越不值钱。所以要自己造机器。拉美照做了三十年，结果好坏参半。|terms of trade/commodity price/commodity prices/import substitution
+lewis|二元经济|1954|刘易斯|典|模|ironl,ricarent|||乡下的活少几个人也照样干完，工厂就能用不变的低工资一直招人。直到有一天招不到，工资开始涨。|structural transformation/structural change/dual economy/surplus labor
+gersch|后发优势|1962|格申克龙|制|理||rostow|史|来晚的国家可以直接买最新的机器，也往往更依赖大银行和政府，因为来不及慢慢攒。|technology adoption/catch-up/convergence club
+rostow|起飞|1960|罗斯托|制|理|marxacc|marxacc|史|传统社会、准备、起飞、成熟、大众消费。五个阶段像机场跑道，书的副标题是“非共产党宣言”。|
+schultz|穷而有效率|1964|舒尔茨|芝|理|marg|lewis||印度的农民不愚昧，给定手里那点东西，他已经做到了最好。要改变，得给他新的种子和学问。|agricultural productivity/smallholder/farmers/agriculture
+haritod|农村人为什么进城|1970|哈里斯、托达罗|新|模|lewis|||城里明明有失业，人还是往里涌，因为他算的是：高工资乘以找到的机会。所以在城里多造岗位，失业可能更多。|rural-urban migration/internal migration/urbanization
+greenr|绿色革命|1966|博洛格等|证|策|schultz|malth|生|矮秆的小麦和水稻，让产量翻倍而不倒伏。几十年里，饥荒的预言没有应验。|green revolution/crop yields/fertilizer/seeds
+senfam|饥荒与权利|1981|阿马蒂亚·森|制|律|rawls|malth|政|1943年孟加拉饿死了两三百万人，那年的粮食并不比前几年少多少。人不是没有粮，是没有换粮的本钱。|famine/famines/food security/food prices
+hurug|东亚奇迹|1993|世界银行、阿姆斯登、韦德等|制|争|gersch,solow,prebis|hand||高储蓄、好教育、猛出口，这没人争。争的是：政府挑选赢家，是帮了忙还是没帮倒忙。|industrial policy/east asia/export-led/miracle
+hayami|分成租佃|1974|斯蒂格利茨、张五常|论|模|coase,moralh|marshs||地主拿一半，佃农拿一半。马歇尔说这样佃农会偷懒；张五常说合同会写明该下多少力；斯蒂格利茨说这是在分担老天的风险。|sharecropping/tenancy
+marshs|佃农的懒惰|1890|马歇尔|新|理|elastic|||多打的一斗只能留下半斗，当然不肯多下力气。英国人照这个道理看不起法国的分成田。|
+yunus|小额信贷|1976|尤努斯|证|策|lemons,folk|||没有抵押，就让五个邻居互相担保。它得了诺贝尔和平奖；后来六国的随机实验说：有用，但不神奇。|microfinance/microcredit/group lending
+hernan|产权之谜|2000|德索托|制|理|alchp,coase|||穷人其实有房子，只是没有房契，不能拿去抵押。书卖得很好；发了房契之后借钱的，没有他想的那么多。|informal sector/informality/informal economy/land titles
+progresa|有条件现金补助|1997|列维等|证|策|humcap,rctd,sencap|||孩子去上学、去体检，才给母亲发钱。墨西哥先随机挑一半村子试，之后几十个国家照抄。|conditional cash transfer/conditional cash transfers/cash transfer/cash transfers
+rctp|随机试验治贫|2003|巴纳吉、迪弗洛、克雷默|证|法|rctd,progresa|sachsg|医|不问“援助有没有用”，只问“发蚊帐该不该收钱”。一个个小问题，用抽签来答。|randomized controlled trial/randomized evaluation/field experiment/field experiments/randomized experiment
+worms|吃药打虫与上学|2004|米格尔、克雷默|证|律|rctp,pigou||医|肯尼亚给孩子吃几毛钱的驱虫药，缺课少了四分之一，连隔壁没吃药的学校也受益。后来为数据重算又吵了一场。|deworming/school attendance
+sachsg|地理决定论|1997|萨克斯、盖洛普|证|律|malth||地|离赤道近、离海远的国家更穷。疟疾、贫土、运费，是不是比政府更要紧？|geography/malaria/tropical/landlocked
+aid|援助之争|2006|伊斯特利、萨克斯、莫约|证|争|rosen,rctp,north|rosen|政|一个说多给钱就能把穷国推出坑，一个说五十年给了两万亿也没推出来。两边都有例子。|foreign aid/development aid
+graduat|毕业计划|2015|巴纳吉等|证|策|yunus,rctp|||给最穷的人一头牛，再加训练、口粮和每周一次的探望。六个国家一起试，停了以后效果还在。|ultra-poor/graduation program/asset transfer
+givedir|直接给钱|2016|豪斯霍费尔、夏皮罗|证|策|rctp,progresa|||不设条件，直接打到手机上。人们没有拿去喝酒，买了铁皮屋顶。周围没拿到钱的人也多赚了一点。|unconditional cash/mobile money
+misall|要素错配|2009|谢长泰、克莱诺|证|模|solow,harbtri,melitz|||好厂借不到钱，差厂占着贷款。若中国和印度的资源也像美国那样分配，制造业生产率能高三到六成。|misallocation/allocative efficiency

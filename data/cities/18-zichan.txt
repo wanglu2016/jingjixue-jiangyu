@@ -1,0 +1,20 @@
+lloyd|概率与保险|1654|帕斯卡、费马|古|法|||数|没赌完的赌局，钱该怎么分？几封信里，两个数学家教会了人类给未来标价。|
+bubbl|郁金香与南海|1720|南海公司的股东们|古|争|||史|牛顿在南海股票上赔了大约两万英镑。据说他讲：我能算天体的运行，算不出人的疯狂。|bubble/bubbles/asset price bubble/speculative
+bachel|投机理论|1900|巴舍利耶|新|模|||数,>物|巴黎一个博士生说，股价像醉汉走路。他比爱因斯坦早五年写下布朗运动的数学，半个世纪没人知道。|random walk
+graham|内在价值|1934|格雷厄姆、多德、威廉斯|制|理|bubbl|||市场先生每天敲门报价，时高时低，你可以不理。股票值多少，看它将来能分给你多少钱。|fundamental value/present value/dividends/dividend
+portf|分散投资|1952|马科维茨|论|模|eu,bernou,lloyd||数,统|别只看每只股票多险，要看它们是不是一起涨跌。答辩时，弗里德曼说这不算经济学。|portfolio choice/portfolio/portfolios/diversification
+capm|资本资产定价模型|1964|夏普、林特纳、莫辛|论|模|portf,arrowd|||能靠分散躲掉的险，没人付你钱。你多赚的那部分，只补偿躲不掉的：大盘跌时，你跟着跌多少。|capm/market beta/capital asset pricing
+arrowsec|状态价格|1953|阿罗|论|模|walras,eu|||一张票，只在下雨那天值一块钱。有了各种天气的票，世上一切证券都能拼出来。|state price/stochastic discount factor/pricing kernel/arrow securities
+emh|有效市场假说|1970|法玛|芝|理|bachel,hayekp,muth|graham||地上不会有一百块钱，有也早被人捡走了。新闻一出来，价格已经改好了，所以谁也赢不了市场，除非运气好。|efficient market/efficient markets/market efficiency
+bs|布莱克–斯科尔斯公式|1973|布莱克、斯科尔斯、默顿|论|模|bachel,arrowsec||物,数|期权可以用股票和借款一刻不停地配出来，所以它只能值那个价。公式一发表，交易员就把它装进了计算器。|option pricing/options/black-scholes/implied volatility/derivatives
+apt|套利定价|1976|罗斯|论|模|capm|||不用讲均衡，只要没有白捡的钱，回报就得由几个共同的因素来定。至于是哪几个，自己去找。|arbitrage/factor model/factor models/risk factors
+eqprem|股权溢价之谜|1985|梅拉、普雷斯科特|论|争|capm,hallc,bernou|arrowd||一百年里，股票每年比国债多赚六个点。要解释它，人得胆小到不像话。这个洞，填了四十年还没填平。|equity premium/risk premium/risk premia/equity risk premium
+shillv|过度波动|1981|席勒|证|律|graham,var,animal|emh||若股价只是将来分红的合计，它不该跳得这么凶。他把一百年的数据画出来，两条线完全不像。|excess volatility/return predictability/predictability of returns/stock return predictability
+ff3|三因子模型|1993|法玛、弗伦奇|芝|律|apt,capm|capm||小公司、便宜的公司，长期赚得多。这是给风险的报酬，还是别人看走了眼？同一张表，两派各取所需。|value premium/cross-section of/fama-french/anomalies/anomaly/size effect
+momen|动量|1993|杰加迪什、蒂特曼|证|律|heur|emh||过去半年涨得好的，接下来半年往往还在涨。连法玛都承认，这是最让他难堪的一条。|momentum
+limarb|套利的限度|1997|施莱弗、维什尼|证|理|apt|emh||明知道价格错了，也未必敢赌：在它变对以前，可能先错得更远，而你的客户已经撤资了。|limits to arbitrage/limits of arbitrage/noise trader/mispricing
+dotcom|非理性繁荣|2000|席勒|证|争|shillv,bubbl,animal|emh||他的书在股市最高点那个月出版。2013年，他和法玛同台领奖，一个说市场有效，一个说市场发疯。|irrational exuberance/stock market boom/overvaluation/investor sentiment
+index|指数基金|1976|博格尔、萨缪尔森|芝|策|emh,portf|||既然赢不了，就把整个市场买下来，只收一点点费。当时被叫作“博格尔的蠢事”，如今管着几十万亿美元。|index fund/index funds/passive investing/mutual fund/mutual funds/etf/active management
+micst|市场微观结构|1985|凯尔、格洛斯滕、米尔格罗姆|论|模|lemons,grossst|||买价和卖价为什么总差一点？因为做市的人不知道来的是散户，还是知道内情的人。|bid-ask/market microstructure/market maker/liquidity provision/high-frequency trading/order flow
+facto|因子动物园|2016|哈维、刘岩、朱和清、科克伦|证|争|ff3,pubb|ff3|统|几十年里，学者找出了三百多个“能赚钱的因素”。把试过的次数算进去，一大半是碰巧。|factor zoo/data snooping/multiple testing
+aifin|机器学习定价|2020|顾诗颢、凯利、修大成|证|法|facto,shillv,ff3||计|不讲道理，只管猜得准。神经网络从九十多个特征里挑信号，赚得比老办法多，只是说不清为什么。|machine learning/neural network/deep learning

@@ -1,0 +1,22 @@
+moralh|道德风险|1963|阿罗|论|理|arrowd||>医|上了保险，就没那么小心了。阿罗用它说明，为什么看病这件事不能完全交给市场。|moral hazard
+knight|风险与不确定|1921|奈特|芝|理||||知道骰子有六面，那是风险；连有几面都不知道，那是不确定。利润是为后者付的报酬。|knightian uncertainty/ambiguity
+eu|期望效用|1944|冯·诺依曼、摩根斯坦|论|模|games,ordin,bernou,lloyd||数|若你的选择满足几条合理的要求，你就好像在最大化一个平均数。此后半个世纪的风险理论都从这里出发。|expected utility
+bernou|圣彼得堡悖论|1738|丹尼尔·伯努利|古|争|||数|一场期望收益无穷大的赌局，没人肯出二十块钱。他说：钱越多，再多一块带来的快乐越少。|risk aversion
+search|搜寻理论|1961|施蒂格勒|芝|理|scissors|walras||同一样东西为什么有几个价？因为打听也要花时间。信息本身，成了一种有价格的商品。|search cost/search costs/price dispersion
+lemons|柠檬市场|1970|阿克洛夫|论|模|knight|welf||卖旧车的知道车况，买的不知道，只肯出平均价，好车就退场了，一路退到没有市场。被三家期刊退过稿。|asymmetric information/adverse selection/lemons
+signal|信号传递|1973|斯宾塞|论|模|lemons,bayes||>生|就算大学什么也没教你，文凭也有用：能力强的人考出来不那么费力，所以它能把人分开。|signaling/signalling
+incomplm|信息不对称与激励|1976|詹森、梅克林|论|理|moralh|||经理花的是股东的钱，自然不会像花自己的钱那样小心。监督、约束和剩下的损失，合起来叫代理成本。|agency cost/agency costs/agency problem/principal-agent
+rothst|保险市场的筛选|1976|罗斯柴尔德、斯蒂格利茨|论|模|lemons,signal|arrowd||保险公司拿两份合同让你自己挑：低价但自付多，高价但全保。健康的人选前者，于是暴露了自己。|insurance market/screening
+stigcred|信贷配给|1981|斯蒂格利茨、韦斯|论|模|lemons,moralh|scissors||利率不能一味往上提，因为只有赌徒才肯借那么贵的钱。于是银行宁可拒绝你，也不涨价。|credit rationing/credit constraint/credit constraints
+holmp|委托代理与激励合同|1979|霍姆斯特伦|论|模|moralh,incomplm|||奖金该跟什么挂钩？凡是能透露努力程度的信息都该写进合同，不能透露的，一条也不要写。|incentive contract/incentive pay/performance pay
+grossst|信息悖论|1980|格罗斯曼、斯蒂格利茨|论|争|hayekp,games|emh||若价格已经包含全部信息，就没人肯花钱去打听；没人打听，价格里又哪来的信息？市场不可能完全有效。|informationally efficient/information acquisition
+milgrom|没有交易定理|1982|米尔格罗姆、斯托基|论|争|bayes,lemons,emh|||对方肯卖给你，他是不是知道什么？人人都这么想，就不该有交易。可股市每天成交上万亿。|trading volume/disagreement/no-trade
+cheap|空谈|1982|克劳福德、索贝尔|论|模|bayes,signal|||说话不花钱，也不必是真的，那还有用吗？只要利益不全相反，就有用，但只能说个大概。|cheap talk/strategic communication
+relat|锦标赛|1981|拉齐尔、罗森|芝|模|holmp|||老板为什么拿那么多？也许不是奖励老板，是让下面所有人有个盼头。|tournament/tournaments
+multit|多任务难题|1991|霍姆斯特伦、米尔格罗姆|论|模|holmp,simon|||按考分给老师发奖金，考不到的就没人教了。有些事量得准，有些事量不准，激励太强反而坏事。|multitask/multitasking/teaching to the test
+career|职业声望|1982|霍姆斯特伦|论|模|holmp,folk,signal|||没有奖金，年轻人也拼命，因为大家在猜他有多大本事。等人人都看清了，他也就不那么拼了。|career concern/career concerns
+twosid|双向道德风险与团队|1972|阿尔钦、德姆塞茨|制|理|coasef|||几个人一起抬东西，谁出了多少力说不清，就得有个人盯着。谁来盯那个人？把剩下的钱都归他。|team production/shirking
+incomplc|不完全合同|1986|格罗斯曼、哈特、摩尔|论|模|coasef,willia,incomplm,nash|||合同写不完所有的可能，没写到的由谁说了算？东西是谁的，谁就说了算。所以产权要紧。|incomplete contract/incomplete contracts/residual control/property rights approach
+rins|医疗保险实验|1987|曼宁、纽豪斯等|证|律|moralh|||把几千户人随机分到不同的保险：全免费的人看病多花三成左右，平均健康却差不多，最穷最病的除外。|health insurance/cost sharing
+infod|信息设计与平台|2019|贝格曼、莫里斯|论|理|persuade,revelp,mechd||计|谁先看到什么，谁后看到什么，这本身可以设计。推荐、排名、评分，都是在安排别人知道什么。|recommendation/recommender/online ratings
+menu|隐私经济学|2016|阿奎斯蒂等|论|理|lemons,search,pigdis||计|你多透露一点，价格也许更贴身，也许更宰人。更麻烦的是：你的朋友透露了，也就等于你透露了。|privacy/personal data

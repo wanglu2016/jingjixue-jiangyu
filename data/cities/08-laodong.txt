@@ -1,0 +1,25 @@
+smithw|补偿性工资|1776|亚当·斯密|典|理|hand|||屠夫的活脏，所以赚得多；刽子手更脏，赚得更多。工资里含着对难受的补偿。|compensating differential/compensating differentials/compensating wage
+ironl|工资铁律|1817|李嘉图、拉萨尔|典|理|malth|smithw||工资一高，穷人就多生孩子，人一多工资又落回只够糊口。它后来输给了蒸汽机和避孕。|subsistence wage
+mpl|边际生产力工资|1899|克拉克|新|理|marg|marxsur||工人拿到的，等于最后那个工人多造出来的。他说这既是事实，也是公道。后一半，很多人不服。|marginal product of labor/marginal productivity
+monops|买方垄断|1933|琼·罗宾逊|凯|模|monocomp,mpl|mpl||镇上只有一家工厂，工人没处可去，工资就压在产出以下。这时候提高最低工资，就业反而可能增加。|monopsony/monopsonistic/employer power
+hicksu|罢工悖论|1932|希克斯|新|争|mpl|||结果要是猜得到，双方提前照办就好，何必罢工？可见总有一方看错了另一方。|strike/strikes/unions/union/collective bargaining
+humcap|人力资本|1961|舒尔茨、贝克尔、明瑟|芝|理|mpl,smithw||>社|念书和买机器是一回事：先花钱，后收益。这个说法刚出来时，有人觉得把人当成了机器。|human capital/schooling/years of education
+mincer|明瑟方程|1974|明瑟|芝|法|humcap||统|多念一年书，工资大约高百分之七到十。用一条式子估了上百个国家，结果惊人地像。|returns to education/return to education/returns to schooling/return to schooling/education premium
+beckdis|歧视的经济学|1957|贝克尔|芝|模|marg||社|老板若宁可少赚也不雇某种人，偏见就有了价格。竞争应当淘汰这样的老板，可是淘汰得很慢。|discrimination/racial/race/black-white
+statdis|统计性歧视|1972|菲尔普斯、阿罗|论|模|lemons,beckdis|||老板不讨厌你，只是看不清你，就拿你那群人的平均数来估你。没有恶意，也可以伤人。|statistical discrimination
+effw|效率工资|1984|夏皮罗、斯蒂格利茨|论|模|moralh,stigcred|walras||工资给得比市场高一点，工人才怕丢饭碗，才不偷懒。可是人人都给高，就有人排队找不到工作。|efficiency wage/efficiency wages
+dmp|搜寻与匹配|1982|戴蒙德、莫滕森、皮萨里德斯|论|模|search,nash,hicksu,schell|walras||一边有人找不到工作，一边有职位招不到人，两边同时存在并不奇怪：找对象是要花时间的。|job search/search and matching/labor market matching/vacancies/unemployment duration
+roy|自选择|1951|罗伊|新|模|mpl||统|打猎的都是最会打猎的，捕鱼的都是最会捕鱼的，拿他们比工资就会上当。移民、上大学，都有这个陷阱。|self-selection/selection into/occupational choice
+hecks|样本选择偏误|1979|赫克曼|证|法|roy,simeq||统|只看有工作的女人的工资，就漏掉了那些嫌工资低而没去工作的。他给出了校正的办法。|sample selection/selection bias
+cardk|最低工资之争|1994|卡德、克鲁格|证|律|did,monops|scissors||新泽西涨了最低工资，隔壁宾州没涨。汉堡店的雇工并没有减少。这篇文章让朋友翻了脸，也换了一代人的方法。|minimum wage/minimum wages
+mariel|马列尔偷渡潮|1990|卡德|证|律|roy|scissors||1980年几个月里十二万多古巴人涌进迈阿密，当地劳动力多了百分之七，本地低技能工人的工资几乎没动。争论至今。|immigration/immigrants/immigrant/migration
+skillb|技能偏向的技术进步|1992|卡茨、墨菲|证|律|humcap,mpl|||大学生越来越多，工资却越来越高，说明需求跑得比供给更快。教育和技术在赛跑。|skill-biased/skill premium/college premium/wage inequality/skilled workers
+taskb|任务与自动化|2003|奥托、利维、默南|证|模|skillb||计|机器替代的不是低技能，而是写得成规则的活。于是中间塌了：两头的工作在增加，办公室和流水线在减少。|automation/routine/robot/robots/job polarization
+robot|机器人与工资|2020|阿西莫格鲁、雷斯特雷波|证|律|taskb,bartik|||每千名工人多一台机器人，就业率大约降百分之零点二，工资降百分之零点四。|robots/industrial robots
+bertmu|简历实验|2004|贝特朗、穆来纳森|证|法|beckdis,statdis,fishr|||五千份假简历，内容一样，只换名字。像白人的名字，多收到一半的回电。|correspondence study/audit study/callback
+goldin|女性就业的U形|1990|戈尔丁|证|律|humcap,beckhh||史|农业社会女人都干活，工业化把她们赶回家，教育和办公室又把她们请出来。两百年连起来是一个U。|gender/women/female labor/female labour/gender gap/gender wage gap
+greedy|贪婪的工作|2014|戈尔丁|证|律|goldin,relat,pill|||同样的学历，差距从第一个孩子开始。工作按“随叫随到”付高价，家里总得有一个人退下来。|child penalty/motherhood/parental leave/flexible work/maternity
+unempins|失业保险|1978|贝利、切蒂|论|模|moralh,search|||发多少才对？发多了，找工作慢；发少了，家里揭不开锅。最合适的那个数，可以从消费掉了多少倒推。|unemployment insurance/unemployment benefits
+remote|居家办公|2015|布卢姆等|证|律|bloom,rctd|||携程让二百多名客服抽签，抽中的在家上班，业绩高一成三，离职减半。五年后，全世界不用抽签都回了家。|working from home/work from home/remote work/telework
+aiwork|生成式AI与工作|2023|布林约尔松、李、雷蒙德|证|律|taskb,bloom,prodpar|skillb|计|给客服配上AI助手，每小时多解决一成四的问题，新手提升最多，老手几乎不变。这一次，技术好像先帮了弱者。|artificial intelligence/generative ai/large language model/machine learning
+canary|煤矿里的金丝雀|2025|布林约尔松、钱达、陈|证|争|aiwork,taskb|aiwork|计|美国工资单数据：到2026年6月，最易受AI影响的岗位上，二十二到二十五岁的就业比同龄人落后约一成九，年长者没有。总的就业看不出大滑坡，原因仍在争。|

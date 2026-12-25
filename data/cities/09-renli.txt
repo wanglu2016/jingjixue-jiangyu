@@ -1,0 +1,21 @@
+malthc|孩子的代价|1960|贝克尔|芝|理|marg,malth||社|为什么越富孩子越少？因为父母的时间贵了，也因为宁可把钱集中在一两个身上。|fertility/family size/birth rate/child quality
+beckhh|家庭是一间工厂|1965|贝克尔|芝|模|humcap,mpl||社|晚饭不是买来的，是用菜、煤气和时间生产出来的。家务也有产量，时间也有价钱。|home production/household production/time use/housework
+marrm|婚姻市场|1973|贝克尔|芝|模|beckhh,galesh||>社|谁和谁结婚，也有供求。男女比例一变，谁迁就谁就跟着变。|marriage market/marriage/divorce/assortative mating
+sen_miss|消失的一亿女性|1990|阿马蒂亚·森|制|律|beckhh,malthc||>政|按正常的男女比例，世界上应当多出一亿女人。她们死于少吃一口、少看一次病。|missing women/sex ratio/son preference
+grossm|健康资本|1972|格罗斯曼（迈克尔）|芝|模|humcap,beckhh||医|身体像一台机器，每年折旧，可以花钱花时间修。读书多的人更会修，于是活得长。|health capital/health outcomes/mortality/life expectancy
+rab|理性成瘾|1988|贝克尔、墨菲|芝|模|eu,reveal||心|抽烟的人知道会上瘾，仍然算过账觉得值？若真如此，预告明年涨烟税，今年就该有人少抽。数据居然有几分支持。|addiction/smoking/cigarette/tobacco/opioid
+coleman|科尔曼报告|1966|科尔曼等|证|律|humcap||社|查了六十多万学生，发现成绩差别主要跟着家庭走，不怎么跟着学校的经费走。教育政策吵了六十年，从这里开始。|student achievement/school spending/school quality/test scores
+heckc|学前教育的回报|2010|赫克曼等|证|律|humcap,rctd,barker||心|佩里幼儿园当年收了五十八个穷孩子，追踪到四十岁：少坐牢，多挣钱。每一块钱每年的回报约百分之七到十。|early childhood/preschool/early education/head start/kindergarten
+starp|小班实验|1999|克鲁格|证|律|rctd,coleman|||田纳西把一万多个孩子随机分班。小班的成绩更好，黑人孩子受益更大。大规模的教育实验，这是头一个。|class size
+teach|好老师值多少钱|2014|切蒂、弗里德曼、罗科夫|证|律|coleman,multit|||把最差的百分之五的老师换成中等水平，一个班的学生一生收入合计多出约二十五万美元（折到现在）。|teacher quality/teacher value-added/teachers/value-added
+barker|起跑线在胎里|2006|阿尔蒙德|证|律|grossm||医|1918年流感时还在娘胎里的人，几十年后读书更少、收入更低、残疾更多。出生前的九个月，也会记账。|in utero/fetal origins/birth weight/prenatal/early life
+moving|搬家的机会|2016|切蒂、亨德伦、卡茨|证|律|rctd,tiebout,mobil||社|抽签给穷人家搬到好社区。大人的收入没变，小时候就搬走的孩子，长大后收入高三成。|neighborhood/neighborhoods/moving to opportunity
+mobil|机会地图|2014|切蒂等|证|律|galton2,coleman||地|在夏洛特，最穷五分之一家庭的孩子爬到最富五分之一的机会是百分之四点四，在圣何塞是百分之十二点九。|intergenerational mobility/economic mobility/social mobility/upward mobility
+galton2|代际传递|1979|贝克尔、托姆斯|芝|模|humcap,malthc,petit||生,统|父亲的收入高出一倍，儿子的会高多少？美国大约一半传了下去，北欧不到三成。|intergenerational/inherited/parental income
+deaths|绝望的死亡|2015|凯斯、迪顿|证|律|grossm,chinash||>医|发达国家的死亡率一直在降，唯独美国没上过大学的中年白人掉头向上：药物、酒精、自杀。|midlife mortality/deaths of despair/drug overdose
+doshlt|医保抽签|2012|芬克尔斯坦等|证|律|rins,rctd,natexp||医|俄勒冈抽签发医保：抽中的人看病更多，欠债更少，抑郁更轻；血压和血糖两年内没有明显变化。|medicaid/medicare/health care/healthcare
+cutler|教育与寿命|2006|卡特勒、勒拉斯–穆内|证|律|grossm,mincer||医|多读几年书的人活得更长，就算收入一样也是如此。差在哪里？抽烟、系安全带、听不听医嘱。|education and health/health inequality/health disparities
+agew|人口老龄化|1980|萨缪尔森、李、曼森等|新|理|olg,malth,modig||医,社|四个年轻人养一个老人，变成两个养一个。不只是养老金的账，利率、房价、投票都跟着变。|aging/ageing/population aging/demographic/retirement/social security
+pill|避孕药与学位|2002|戈尔丁、卡茨|证|律|goldin,malthc||医|1970年前后各州先后让未婚女子拿到避孕药。拿得到的地方，女律师和女医生多了起来。|contraception/birth control/abortion
+divi|人口红利|1998|布卢姆（大卫）、威廉姆森|证|理|malth,solow|||婴儿不再死，过一阵才少生。中间有一代人：干活的多，要养的少。东亚的奇迹，约有三分之一算在这上面。|demographic dividend/demographic transition/population growth
+airq|淮河两岸的空气|2013|陈玉宇、埃本斯坦、格林斯通、李宏彬|证|律|hedon,barker,rdd||医,地|淮河以北烧煤供暖，以南不供。一条河的两岸，空气差了一截，寿命的估计也差了几年。|air pollution/pollution exposure/pollution

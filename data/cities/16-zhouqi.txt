@@ -1,0 +1,28 @@
+cangp|常平仓|-54|耿寿昌|古|策|qingzhong,huozhi|||丰年加价收粮，荒年减价卖出，既不伤农，也不饿民。1938年美国农业部长华莱士建“常平仓”，承认灵感来自中国。|buffer stock/price stabilization/price support
+say|萨伊定律|1803|萨伊|典|理|hand|||生产出一样东西，就等于给别的东西开了一个市场。照这个说法，全面的卖不出去是不可能的。|
+juglar|商业周期|1862|朱格拉|新|律|||统,医|这位医生改行去数银行的账，发现繁荣、危机、清算像发烧一样隔几年来一次。他说，萧条的唯一原因是繁荣。|business cycle/business cycles
+sismo|消费不足|1819|西斯蒙第、马尔萨斯|典|争||say||机器越来越能产，工人越来越买不起。他是最早说全面过剩真会发生的人之一。|
+austrc|奥地利周期论|1912|米塞斯、哈耶克|芝|理|wicks|||利率被压得太低，大家动手盖一堆根本盖不完的楼。衰退不是病，是把错误的投资清掉。|credit boom/credit booms/overinvestment
+keynes|有效需求|1936|凯恩斯|凯|理|liqp,sismo,animal,juglar|say,walras||工厂关门，不是工人太懒，是没人来买。大家都想省钱，结果谁也没省成。得有个人先花钱，这个人只能是政府。|keynesian/aggregate demand/new keynesian
+multip|乘数|1931|卡恩、凯恩斯|凯|模||||政府修路付一块钱，工人拿去买鞋，鞋匠又去买面包。一块钱转了几手，国民收入就多了不止一块。到底多几块，至今没谈拢。|fiscal multiplier/fiscal multipliers/fiscal stimulus/fiscal policy
+islm|IS–LM模型|1937|希克斯|凯|模|keynes,multip|||四百来页难懂的《通论》，被希克斯画成两条线的一个叉。几代官员靠它想问题，希克斯晚年自己倒不太信了。|is-lm
+phill|菲利普斯曲线|1958|菲利普斯|凯|律|keynes||工|英国近百年的数据里，失业低的年份工资涨得快。政府以为找到了一张价目表：想要少一点失业，就多付一点通胀。|phillips curve/inflation-unemployment
+okun|奥肯定律|1962|奥肯|凯|律|keynes,gdp||统|产出比潜力少两到三个点，失业就多一个点。粗糙，可是好用。|okun/output gap
+kydrec|自然失业率|1968|弗里德曼、费尔普斯|芝|理|phill,fried|phill||通胀只能骗工人一回。等大家都料到了，曲线就竖起来，失业一点没少，通胀还留着。十年后的滞胀替他们作了证。|natural rate of unemployment/nairu/inflation expectations/expected inflation
+muth|理性预期|1961|穆特|芝|理||simon||人的猜测也许会错，但不会总朝同一边错。这个假设先被用在猪肉价格上，后来掀翻了宏观经济学。|rational expectations
+lucasc|卢卡斯批判|1976|卢卡斯|芝|理|muth,kydrec|islm,phill||人会看着政策改主意，所以用过去的数据估出来的规律，一拿来做政策就失灵。守门员站位变了，罚球的脚法也会变。|lucas critique/policy invariance
+rbc|真实周期|1982|基德兰德、普雷斯科特|芝|模|solow,muth,kydrec|keynes||衰退也许只是技术暂时变差，大家聪明地选择少干点活。批评的人问：大萧条难道是一场集体休假？|real business cycle/technology shock/technology shocks/productivity shock/productivity shocks
+hallc|消费随机游走|1978|霍尔|芝|律|modig,muth|||若人已经把将来想好了，明天花多少的最好猜测，就是今天花多少。2026年，他因此与伍德福德同获诺贝尔奖。|consumption smoothing/permanent income/euler equation
+sticky|价格粘性|1983|卡尔沃、泰勒、曼昆|凯|模|keynes,muth|rbc||重印一次菜单要花钱，所以店家隔一阵才改一次价。这一点点懒，就够让央行的一举一动影响真实的饭碗。|sticky price/sticky prices/price rigidity/nominal rigidities/menu cost/menu costs/price stickiness
+nkm|新凯恩斯框架|2003|伍德福德、克拉里达、加利、格特勒|凯|模|sticky,taylor,rbc,hallc,kydrec|||用真实周期派的零件，拼出了凯恩斯派的结论。央行的话和央行的手一样要紧，因为今天的花销取决于对明天的预料。|new keynesian model/dsge/forward guidance
+minsky|金融不稳定假说|1975|明斯基|凯|理|keynes,bageh|emh||太平久了，大家胆子就大，借钱越借越险。稳定本身在制造不稳定。他生前没几个人听，2008年突然人人都在引用。|financial instability/financial crisis/financial crises/leverage cycle
+debtd|债务通缩|1933|费雪|新|理|fisherq|||大家抢着还债，抛货套现，物价一跌，剩下的债反而更重了。他自己在1929年的股市里赔光了家产。|deflation/debt deflation/deleveraging
+finacc|金融加速器|1989|伯南克、格特勒、清泷信宏、摩尔|凯|模|debtd,lemons|rbc||房价跌，抵押就缩，借不到钱，只好卖房，房价再跌。小石子就这样滚成了雪崩。|financial accelerator/financial frictions/collateral constraint/collateral constraints/balance sheet channel
+aiyag|异质主体宏观|1994|艾亚格里、哈格特|论|模|ramsey,moralh|rbc|数|把“一个代表性的人”换成几百万个有穷有富、各自担心丢工作的人。穷人多存钱防身，利率因此被压低。|heterogeneous agents/precautionary saving/precautionary savings/incomplete markets/idiosyncratic risk
+hank|HANK模型|2018|卡普兰、莫尔、维奥兰特|凯|模|aiyag,nkm,hank2,sticky|nkm||降息怎样起作用？旧答案是人们愿意提前花；新答案是有人有了工作，而穷人一拿到钱就花。|heterogeneous agent new keynesian/hank
+uncert|不确定性冲击|2009|布卢姆|证|律|knight,sticky,schump|||看不清前路时，老板既不招人也不裁人，先等等看。等的人多了，等待本身就成了衰退。|uncertainty/policy uncertainty/uncertainty shocks
+romerr|用叙事找冲击|1989|罗默夫妇|证|法|friedsw,var|||把美联储几十年的会议记录一页页读完，找出那些“故意踩刹车”的时刻，再看后来发生了什么。|monetary policy shock/monetary policy shocks/monetary shocks/narrative approach
+var|向量自回归|1980|西姆斯|证|法|simeq|simeq|统|不必先编好故事，让几个数列自己说话：油价跳一下，看产出和物价怎样一波一波地应。|vector autoregression/structural var/impulse response
+psych|疫情与宏观|2020|艾肯鲍姆、雷贝洛、特拉班特等|论|模|rbc,pigou,hardin||医|人怕传染自己会躲在家里，可想不到自己会传给别人。关店救命，要付出多深的衰退？几周之内写出了几百篇。|covid-19/pandemic/epidemic/lockdown/lockdowns
+infl22|通胀归来|2022|伯南克、布兰查德、莱斯等|凯|争|phill,keynes,inflt|||2021年起物价猛涨，是供应断了，是发钱发多了，还是老板趁机加价？多数拆解说：先是供给，后来是太紧的劳动力市场。|inflation surge/post-pandemic inflation/supply shocks/supply shock/energy prices
+modig|生命周期假说|1954|莫迪利安尼、布伦伯格|新|模|ramsey,fishere|||年轻时借，中年时存，老了慢慢花。人想要的是一辈子过得差不多，不是今天有多少就花多少。|life cycle/life-cycle/household saving/consumption and saving/wealth accumulation

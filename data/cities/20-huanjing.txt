@@ -1,0 +1,20 @@
+mengz|斧斤以时入山林|-300|孟子|古|理|||哲|渔网别太密，砍树看季节，鱼和木头就用不完。最早的可持续利用，写在劝国王行仁政的话里。|
+jevonp|杰文斯悖论|1865|杰文斯|新|争|malth|||蒸汽机更省煤了，英国烧的煤反而更多。省下来的，会以另一种方式花掉。|rebound effect/energy efficiency/energy consumption
+faust|林子何时砍|1849|福斯特曼|新|模|||工|树长得慢于利息时就该砍。这位林务官的算式，比大多数经济学家更早弄懂了时间的价钱。|forest/forests/forestry/deforestation
+hotelr|霍特林法则|1931|霍特林|新|模|faust||数|地下的油是一笔存款：不挖，油价就得每年按利息涨，不然现在就该全挖出来。实际油价从来不听话。|exhaustible resource/exhaustible resources/oil price/oil prices/oil
+hardin|公地悲剧|1968|哈丁|制|理|prison,malth||生|多放一头羊，好处是我的，啃秃的草场是大家的。每个牧人都这样想，草场就没了。|tragedy of the commons/fishery/fisheries/overfishing/groundwater
+gordfi|渔业经济学|1954|戈登（斯科特）|新|模|pigou,ricarent,mengz||生|谁都可以下网的海，会一直捕到谁也赚不到钱为止。比哈丁的羊早了十四年，只是没人写成寓言。|
+limits|增长的极限|1972|罗马俱乐部|制|争|malth|solow|计,地|计算机说：照这样下去，一百年内会撞墙。经济学家反驳说，价格一涨，人就会想出别的办法。|limits to growth/sustainability/sustainable development
+simbet|西蒙与埃尔利希的赌局|1980|西蒙（朱利安）、埃尔利希|芝|争|hotelr|limits|生|赌五种金属十年后更贵还是更便宜。人口多了八亿，金属却都便宜了。生物学家寄来一张支票。后人说，换个十年他就输了。|scarcity of resources/mineral/minerals
+dales|排污权交易|1968|戴尔斯、克罗克|制|策|coase,pigou|||先定下一共能排多少，再发证，证可以买卖。谁减得便宜，谁就多减。|cap-and-trade/emissions trading/emission permits/tradable permits/allowance
+weitz|价格还是数量|1974|韦茨曼|论|模|pigou,dales,knight|||该收税，还是定总量？要是超一点就出大祸，就定总量；要是减排的成本说不准，就收税。|prices vs. quantities/instrument choice
+acid|酸雨交易|1995|美国国会、施马伦西、斯塔文斯|证|策|dales,weitz|||让电厂买卖二氧化硫的指标，减得比要求快，花费远低于预估。经济学家最爱讲的一次胜利。|sulfur dioxide/acid rain/clean air act
+porter|波特假说|1991|波特|制|争|arrowinn,schump|pigou||管得严，反而逼出了新技术，企业更有竞争力。经济学家不太信：若真有一百块在地上，他们早捡走了。|environmental regulation/environmental regulations/environmental policy
+ekc|环境库兹涅茨曲线|1991|格罗斯曼、克鲁格|证|律|kuznets|limits||越富越脏，再富又变干净。二氧化硫是这样，二氧化碳却不太听话。|environmental kuznets/economic growth and the environment
+dice|气候与经济模型|1992|诺德豪斯|论|模|ramsey,pigou,solow||地,>地|把碳、温度和产出写进同一套方程，第一次能问：每排一吨，将来要赔多少？2018年得奖。|climate change/climate policy/global warming/integrated assessment
+stern|贴现率之争|2006|斯特恩、诺德豪斯、韦茨曼|凯|争|dice,ramsey,rawls|dice|哲|把一百年后的人和今天的人看得一样重，现在就该大干；打个折扣，就可以慢慢来。整场争论系在一个小数点上。|discount rate/discounting/social discount rate/intergenerational equity
+scc|碳的社会成本|2010|美国政府工作组|证|法|dice,weitz|||多排一吨二氧化碳，全世界一共受多少损失？2010年说二十一美元，2023年说一百九十，2025年新一届政府干脆不算了。|social cost of carbon/carbon price/carbon pricing/carbon tax/carbon taxes/carbon emissions
+fattail|肥尾与灾难|2009|韦茨曼|论|理|knight,dice|dice|统|谁也不能排除升温十度的可能，哪怕只有百分之一。对付灭顶之灾，不能拿平均数来算账。|catastrophe/catastrophic/rare disaster/rare disasters/natural disaster/natural disasters
+dellj|温度的账单|2012|德尔、琼斯、奥尔肯|证|律|sachsg,dice,did||地|穷国每热一度，那一年的增长约少一点三个点；富国几乎看不出。热，专挑穷人。|temperature/extreme heat/weather shocks/rainfall/weather
+greenpx|绿色悖论|2008|辛恩|论|争|hotelr,pigou|||宣布以后要严管，石油国家就会趁现在拼命卖。好心的政策，可能让坏事提前发生。|green paradox/fossil fuel/fossil fuels/coal
+lspeed|学习曲线与光伏|1936|赖特（西奥多）|制|律|gvcfac||工|累计产量每翻一番，成本就降两成上下。飞机如此，太阳能板更是如此：四十多年降掉了九成九。|learning by doing/learning-by-doing/solar/renewable/renewable energy/electricity

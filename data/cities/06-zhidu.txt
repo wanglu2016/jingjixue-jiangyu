@@ -1,0 +1,24 @@
+locke|劳动产权|1690|洛克|古|理|||哲|你在一块荒地上流了汗，它就是你的，只要给别人留下足够多、同样好的。|
+mandev|蜜蜂的寓言|1714|曼德维尔|古|争|||哲|蜂巢里人人奢侈、虚荣、贪心，国家兴旺；忽然大家都变得正直，百业萧条。私恶成公利，这话当时吓坏了人。|
+yantie|盐铁之议|-81|桑弘羊、贤良文学|古|争|qingzhong|huozhi|政|盐和铁该不该官营？一方说要养兵、要平抑富商，一方说官府不该和百姓争利。两千多年后，辩论的骨架几乎没变。|state-owned/state ownership/soe
+khald|群体凝聚力与税|1377|伊本·赫勒敦|古|理||||王朝开始时税率低而收入多，末年税率高而收入少，因为人们没了干活的心气。他还说，手艺随人口聚集而兴。|
+marxw|生产关系与制度|1859|马克思|马|理|ricarent||哲,史|手推磨产生的是封建主的社会，蒸汽磨产生的是工业资本家的社会。制度不是天上掉下来的。|
+weberpe|新教伦理|1905|韦伯|制|理||marxw|社|为什么资本主义先在这里长出来？他说，因为有人把赚钱当成修行，赚了又不肯花。后来的数据多半指向识字率。|protestant/religion/religiosity
+commons|制度经济学|1934|康芒斯|制|理|veblen|walras|法|交易不是两个人和两件东西，而是法院、工会、惯例在背后撑着的一场权利转让。|
+coasef|企业的性质|1937|科斯|制|理|hand|walras||既然市场这么好，为什么还有公司？因为每次都去市场上找人、谈价、签约，太费事。他写下初稿时二十一岁。|theory of the firm/firm boundaries/vertical integration/make or buy
+coase|科斯定理|1960|科斯|制|理|coasef|pigou|法|牛吃了邻家的麦子，该谁赔？若谈判不花力气，谁赔都一样，最后做法相同。可谈判总是要花力气的，所以法律要紧。|coase/transaction cost/transaction costs
+alchp|产权理论|1967|德姆塞茨|制|理|coase,locke|||皮毛贸易兴起以后，印第安部落才开始划分猎场。东西值钱到值得划界，产权就出现了。|property rights/land titling/land rights
+posner|法律的经济分析|1973|波斯纳|芝|理|coase||>法|法官未必学过经济学，判的案子却常常像在算成本。这门学问后来进了美国每一所法学院。|law and economics/liability/tort
+becrime|犯罪的算计|1968|贝克尔|芝|模|eu||>社,法|小偷也会算：偷到能得多少，被抓的机会多大，抓了关多久。他是在赶时间、决定要不要违章停车时想到的。|crime/criminal/deterrence/incarceration/police
+willia|资产专用性|1975|威廉姆森|制|理|coasef,simon||法|为一个客户专门造了一条铁路，你就被他拿住了。越是离了对方不值钱的投资，越该放进同一家公司。|asset specificity/hold-up/holdup/relationship-specific
+north|制度与制度变迁|1990|诺斯|制|理|coase,commons|solow|史|制度是人给自己定的游戏规则。国家穷，常常不是不聪明，是规则奖励了抢，没有奖励做。|institutions/institutional quality/institutional change
+ostrom|公共池塘的自治|1990|奥斯特罗姆|制|律|folk,alchp|hardin|政|瑞士的高山牧场、日本的山林、西班牙的水渠，几百年没被用垮，既没私有，也没国管。村民自己定规矩。|common pool/common-pool/community management/collective action
+greif|商人的联盟|1989|格雷夫|制|模|folk,willia||史|十一世纪的马格里布商人把货托给远方的代理，没有法院可告。谁骗了一次，全体不再雇他。|informal institutions/contract enforcement/enforcement institutions
+legalor|法律起源|1998|拉波塔、洛佩斯-德-西拉内斯、施莱弗、维什尼|证|律|north,coase||法|用普通法的国家，股市一般更发达，股东保护也更好。这到底是法律的功劳，还是别的什么，争论至今。|legal origin/legal origins/investor protection/shareholder protection
+ajr|殖民起源|2001|阿西莫格鲁、约翰逊、罗宾逊|证|律|north,iv,natexp|sachsg|史|欧洲人死得多的地方，他们只来掠夺；死得少的地方，他们住下来建制度。两百年前的死亡率，还看得见今天的收入。|colonial/colonialism/colonization/extractive institutions
+ajrwhy|通往专制与民主|2006|阿西莫格鲁、罗宾逊|论|模|ajr,mechd,olson||政|富人给出投票权，不是心软，是因为口头答应下次再分，没人信。选举是一份赖不掉的承诺。|democratization/democracy/autocracy
+trustc|社会资本与信任|1993|帕特南、纳克、基弗等|证|律|north,folk||社,政|借钱给陌生人的国家更富。意大利北部的合唱团和今天的好政府，隔着几百年连在一起。|social capital/trust
+nunn|奴隶贸易的长影|2008|纳恩|证|律|ajr,trustc,iv||史|被贩走的人越多的地方，今天越穷，人与人也越不相信。几百年前的绑架，还留在账本上。|slave trade/slavery/long-run persistence/historical persistence
+cultur|文化与经济|2006|圭索、萨皮恩扎、津加莱斯|证|理|weberpe,trustc,theoryms||社|信仰、家庭观念、对陌生人的态度，过去被当作说不清的东西，现在被当作可以测量的变量。|culture/cultural/cultural values
+corrup|腐败|1993|施莱弗、维什尼|论|模|becrime,captur,olson||政|一个收费站收一次，十个收费站各收各的，后者最坏：彼此不管，把路上的人都收跑了。|corruption/bribery/bribes
+nonmarx|道德经济|1944|波兰尼|制|理|marxw,commons|hand|社,史|市场不是自然长出来的，是国家用法令造出来的。把土地和劳动也当商品卖，社会就会起来自卫。|

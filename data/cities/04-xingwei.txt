@@ -1,0 +1,22 @@
+theoryms|同情与旁观者|1759|亚当·斯密|典|理||mandev|哲|写《国富论》的人先写了一本《道德情操论》：人再自私，也会因为别人的喜悦而喜悦。经济学家后来才想起这一本。|altruism/social preference/social preferences
+veblen|炫耀性消费|1899|凡勃伦|制|理||marg|社|有些东西正因为贵才有人买。花钱不是为了享用，是为了让人看见。|conspicuous consumption/status good/relative income/status concern
+animal|动物精神|1936|凯恩斯|凯|理|||心|多数投资不是算出来的，是一股想干点什么的冲动。冲动没了，光靠算账，企业就会死。|animal spirits/sentiment/confidence
+allais|阿莱悖论|1953|阿莱|论|争||eu||同样的赌局换个写法，连萨维奇这样的理论家也选得前后矛盾。期望效用的第一道裂缝。|allais/non-expected utility
+simon|有限理性|1955|西蒙|证|理||marg|心,计|人不是在找最好的，是在找够好的。脑子的算力也是稀缺品。|bounded rationality/boundedly rational/satisficing
+ellsb|埃尔斯伯格悖论|1961|埃尔斯伯格|论|争|knight|eu||一个罐子红黑各半，另一个不知道几比几，多数人宁可押前一个。人怕的不只是风险，更怕不知道。|ambiguity aversion/ellsberg
+heur|启发与偏误|1974|特沃斯基、卡尼曼|证|律|simon||心|想得起来的就以为常见，像的就以为是。这些捷径多半好用，错起来却错得很有规律。|heuristic/heuristics/cognitive bias/behavioral bias
+prosp|前景理论|1979|卡尼曼、特沃斯基|证|模|allais,heur|eu|心|丢一百块的难受，抵得上赚两百块的高兴。人看的不是最后有多少，而是比刚才多了还是少了。|prospect theory/loss aversion/reference point/reference dependence/reference-dependent
+endow|禀赋效应|1980|塞勒|证|律|prosp|coase|心|随手送给你一个杯子，你就不肯按原价卖了。东西一到手，就好像贵了一倍。|endowment effect/status quo bias
+ultim|最后通牒博弈|1982|居特等|证|律|subgame|nash|心|我来分十块钱，你不同意就谁也拿不到。理论说给你一分你也该要，可是分得太少，多数人宁可掀桌子。|ultimatum game/fairness/dictator game
+mental|心理账户|1985|塞勒|证|理|prosp,simon|modig|心|丢了一百元现金照样看戏，丢了一百元的票就不看了。钱在人心里装在不同的信封里。|mental accounting
+overc|过度自信|1999|卡默勒、洛瓦洛等|证|律|heur,prosp||心|多数司机觉得自己开得比中位数好。多数开张的小店，几年内会关门。|overconfidence/overconfident/overoptimism
+fehr|公平偏好|1999|费尔、施密特|证|模|ultim,theoryms,nash||心|在效用里加一项“见不得差得太多”。少数在意公平的人，有时能让所有人都合作，有时正好相反。|inequality aversion/reciprocity/social preferences
+hyper|双曲贴现|1997|莱布森|证|模|ramsey,heur|modig|心|明天开始减肥。到了明天，还是明天开始。人对“现在”特别偏心，所以会自己给自己上锁。|hyperbolic discounting/present bias/self-control/present-biased/time inconsistency
+save401|自动加入|2001|马德里安、谢伊|证|策|hyper,simon|||养老金计划从“要填表才加入”改成“要填表才退出”，新员工的参加率从大约一半跳到八成多。一个字没多花。|automatic enrollment/default option/default effect/401(k)
+nudge|助推|2008|塞勒、桑斯坦|证|策|save401,endow,heur||法,>政|不禁止，不罚款，只改一改默认选项和摆放的位置。支持的人说温和，反对的人说这是牵着人走。|nudge/nudges
+narra|叙事经济学|2017|席勒|证|理|animal||生,史|“房价只涨不跌”这句话像流感一样传染。故事有自己的传播曲线，还会推着经济走。|narrative/narratives
+scarc|稀缺占满头脑|2013|穆来纳森、沙菲尔|证|理|simon,rinat||心|为钱发愁时，人的判断力像熬了一夜。穷不只是钱少，还是脑子没有空位。后来的重复实验结果不一。|scarcity/cognitive load
+repsoc|社会规范与形象|2006|贝纳布、梯若尔|证|模|signal,fehr,veblen||社|给献血的人发钱，献血的反而少了：原来的好人，现在看着像为钱。奖赏会把荣誉挤走。|social norm/social norms/social image/crowding out intrinsic
+rinat|理性疏忽|2003|西姆斯|论|模|simon||计|注意力像一根细管子，每秒只能流过那么多。人不是傻，是把有限的注意力花在了要紧处。|rational inattention/inattention/limited attention
+weird|小社会的大实验|2001|亨里奇、鲍尔斯等|证|律|ultim,folk||地,>心|把最后通牒博弈带到十五个小型社会，马奇根加人给得很少，靠捕鲸合作的拉马莱拉人给得过半。没有一种人性叫“标准”。|cross-cultural/culture and cooperation
+heals|生活满意度|1974|伊斯特林|制|争|veblen,marg||心|同一国里，有钱的更快乐；可几十年里全国都富了，平均的快乐却没怎么涨。这个悖论到今天还在吵。|happiness/life satisfaction/subjective well-being/subjective wellbeing

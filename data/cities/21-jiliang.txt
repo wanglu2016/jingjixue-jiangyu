@@ -1,0 +1,26 @@
+petit|回归到均值|1886|高尔顿|古|法|||生,>统|高个子父亲的儿子也高，但没那么高。他给这现象起名叫“回归”，这个词后来成了整门学问的主要工具。|regression to the mean/mean reversion
+fishr|随机化|1925|费希尔|证|法|petit||统,生|一杯奶茶，先倒奶还是先倒茶？一位女士说她尝得出。把八杯的次序打乱，运气就没了藏身之处。|randomization/randomized/randomised
+frisch|计量经济学会|1930|弗里施、费雪、丁伯根|新|理|||统,数|理论、数学、统计，三样合起来才叫经济学。弗里施造了“计量经济学”这个词，也造了“宏观”和“微观”。|econometric/econometrics
+io|投入产出表|1936|里昂惕夫|新|法|walras,quesnay||数|造一吨钢要多少煤，挖一吨煤又要多少钢？把全国的行业排成一张大表，一处动，处处算得清。|input-output/production network/production networks/input–output
+iv|工具变量|1928|赖特（菲利普）|证|法|scissors,elastic||统,生|雨水只影响庄稼收成，不影响人想不想吃。借它的手去推价格，就能看清需求。藏在一本讲油脂关税的书的附录里。|instrumental variable/instrumental variables/instrument/instruments
+simeq|概率革命与联立方程|1944|哈维默、考尔斯委员会|新|法|frisch,walras,iv||统|我们看见的价格和数量，已经是供求互相较劲的结果。不先讲清模型，数据自己不会告诉你谁推动谁。|simultaneous equations/identification/structural estimation/structural model
+keytin|第一个宏观计量模型|1939|丁伯根|凯|模|frisch,keynes||物|他为美国经济写了四十八个方程。凯恩斯评论说：像炼金术。三十年后，第一个诺贝尔经济学奖给了他和弗里施。|macroeconometric/forecasting model
+coint|协整|1987|格兰杰、恩格尔|证|法|frisch||统|两个醉汉各走各的，你猜不到；若中间牵着一条狗绳，他们就分不远。许多看似有关的数列，其实没有那条绳。|cointegration/cointegrated/unit root/unit roots/long-run relationship
+arch|波动会扎堆|1982|恩格尔、博勒斯莱夫|证|法|frisch,bachel,var||统|大跌之后常常还有大跌大涨，平静之后还是平静。明天涨还是跌猜不到，明天晃得厉不厉害，倒是可以猜。|arch/garch/volatility/stochastic volatility
+gmm|广义矩估计|1982|汉森|证|法|simeq,hallc,iv||统|不必把整个世界写完，只要理论告诉你“哪几个平均数应该是零”，就够估计了。|gmm/method of moments/generalized method
+heckm|时间序列的断点|1989|汉密尔顿、佩龙|证|法|var||统|经济好像有两副面孔，在好日子和坏日子之间跳来跳去。让数据自己说，它是哪天变的脸。|structural break/structural breaks/regime switching/regime-switching/markov-switching
+lalonde|计量方法的考试|1986|拉隆德|证|争|hecks,fishr|hecks||先有随机实验的正确答案，再让当时最好的统计方法去猜。猜出来五花八门，有的连正负都错了。|program evaluation/training program/job training/evaluation of social programs
+rubin|潜在结果|1974|鲁宾、霍兰、因本斯|证|理|fishr||统|你吃了药，头不疼了。没吃会怎样？永远看不到。因果推断的根本难题，是数据里永远缺了一半。|treatment effect/treatment effects/causal inference/causal effect/potential outcomes
+did|双重差分|1985|斯诺、阿申费尔特、卡德|证|法|rubin||医|一处变了，一处没变，前后各量一次，差的差就是影响。斯诺医生1855年查霍乱就用过这一招。|difference-in-differences/difference-in-difference/differences-in-differences/event study/event-study
+natexp|自然实验|1990|安格里斯特、克鲁格|证|法|iv,rubin,lalonde|simeq|史|征兵靠抽签，入学靠生日。老天替你掷了骰子，只要你看得见。|natural experiment/natural experiments/quasi-experimental/quasi-natural
+late|局部平均处理效应|1994|因本斯、安格里斯特|证|模|iv,rubin,natexp,roy|simeq|统|工具变量量出来的，只是那些“被它推了一把才改主意”的人。总去的和总不去的，它一句也没说。|local average treatment effect/compliers/heterogeneous treatment/marginal treatment effect
+rdd|断点回归|1999|西斯尔思韦特、安格里斯特、拉维|证|法|rubin,natexp,fishr||心|五百九十九分和六百分的学生，本来没有差别，命运却不同。在那条线的两边比一比，就像做了实验。|regression discontinuity/regression-discontinuity
+bartik|份额移动工具|1991|巴蒂克|证|法|iv|||全国的钢铁都不行了，偏偏你这个城有很多钢厂。用这一点造出来的冲击，不怪本地人。|shift-share/bartik/labor demand shock/local shocks/job loss/displaced workers/displacement
+rctd|社会实验|1968|海瑟·罗斯、负所得税实验|证|法|fishr||医|直接给穷人发钱，他们会不会不干活了？第一次，把几千户人家像试药一样分组。答案：会少干一点点。|social experiment/negative income tax/guaranteed income/universal basic income
+synth|合成控制|2003|阿巴迪、加尔德亚萨瓦尔|证|法|did,rubin|||没有哪个地方和巴斯克一模一样，就拿西班牙几个地区按比例拼一个“假巴斯克”，看没有恐怖活动时会怎样。|synthetic control
+credib|可信性革命|2010|安格里斯特、皮施克|证|理|natexp,did,rdd,rctd,lalonde|simeq||利默1983年写过《把计量经济学里的骗局拿掉》。二十七年后，他们说：办法找到了，靠的是好的研究设计，不是更花哨的公式。|credibility revolution/research design/credible identification
+chett|充分统计量|2009|切蒂|证|法|saezt,mirr|simeq||不必知道整台机器怎样转，只要测准几个弹性，就能判断一项政策好不好。|sufficient statistic/sufficient statistics
+pubb|发表偏误|2016|布罗德尔等|证|律|credib,did||统|把五万个检验值画成一张图，刚过“显著”的门槛那里凸起一个包，门槛前面塌下去一块。有人在帮数据过关。|publication bias/p-hacking/replication/reproducibility
+camer|经济学的重复|2016|卡默勒等|证|律|pubb,smithv,ultim||心|把十八个实验重做一遍，十一个成立，效果平均只有原来的六成多。比心理学好些，但也不算好。|replicability/replications/external validity
+twfe|双重差分的翻修|2021|古德曼–培根、卡拉韦、圣安娜、德谢斯马尔坦等|证|争|did,credib,rubin|did||政策分批上马时，老办法会拿“已经治过的”当“没治过的”来比，有时正的算成了负的。一大批论文要重算。|staggered/two-way fixed effects
+mlcaus|机器学习遇上因果|2018|切尔诺茹科夫、阿西、因本斯|证|法|late,rubin,hecks||计|机器擅长猜，不擅长问为什么。先让它把杂七杂八的因素扫干净，再来估那一个要紧的数。|double machine learning/causal forest/high-dimensional/lasso

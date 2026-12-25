@@ -1,0 +1,20 @@
+thunen|孤立国|1826|杜能|典|模|ricarent||地|平原中央一座城，四周一圈圈：近处种菜养牛，远处种粮，再远放牧。他自己是种田的，账本记了几十年。|land use
+weber|工业区位|1909|韦伯（阿尔弗雷德）|制|模|thunen||地|炼钢厂靠煤矿还是靠市场？把原料和成品的运费一起放上秤，厂子会自己滑到最省的那一点。|industrial location/firm location/plant location
+marshag|产业集聚|1890|马歇尔|新|理|gvcfac|||谢菲尔德的刀，斯塔福德郡的瓷。同行扎堆，手艺就像飘在空气里，孩子不知不觉就学会了。|agglomeration/industrial clusters/clusters
+christ|中心地理论|1933|克里斯塔勒|制|模|thunen,marshag||地|德国南部的城镇像蜂巢：大镇管小镇，小镇管村子。卖面包的村村有，卖钢琴的只在大城。|central place/city size
+zipf|齐普夫定律|1949|齐普夫、奥尔巴赫|制|律|paretol||物,统|第二大的城约是第一大的一半，第三大的约是三分之一。从古罗马到今天的美国，差不多都这样，没人完全说得清为什么。|zipf/city size distribution/gibrat
+alonso|城市地租模型|1964|阿隆索、穆特、米尔斯|新|模|thunen,marg|||住得近房租贵，住得远路费贵，两样加起来人人一样。所以市中心盖高楼，郊外盖平房。|urban land/commuting/monocentric/house prices/housing prices/housing market
+jacobs|多样性造城|1969|雅各布斯|制|理|marshag||社|底特律只造车，就跟着车一起衰落；纽约什么都做一点，总有新东西冒出来。新行当是旧行当杂交出来的。|urban diversity/cities/urban growth
+schelt|隔离模型|1971|谢林|论|模|schell||社,>计|没有人讨厌邻居，只是不想自己太孤单。一格一格地搬几轮，整座城就黑白分明了。|segregation/residential segregation
+rosenr|好天气的价钱|1982|罗巴克、罗森|芝|模|hedon,alonso,tiebout|||阳光明媚的地方，房租高、工资低。两样一减，就是人们愿意为阳光付的钱。|amenities/amenity/quality of life
+krugg|核心与边缘|1991|克鲁格曼|论|模|krugt,marshag,zipf|ho|地|运费很高，各地自给自足；运费降到某一点，工厂忽然全跑到一边去。谁成为中心，可能只差一点偶然。|economic geography/new economic geography/core-periphery
+vonthh|历史还是地理|2002|戴维斯、温斯坦|证|律|zipf,krugg|krugg|史|广岛被炸平二十年后，人口又回到了原来的轨道。城市的位置，好像比核弹更固执。|bombing/city growth/persistence of cities
+glaes|城市的胜利|2011|格莱泽|芝|理|jacobs,lucash|||人挤在一起会传病、会堵车，也会互相教。电话和网络没有让城市消失，反而让见面更值钱。|urban wage premium/density/productivity of cities
+moret|当地乘数|2010|莫雷蒂|证|律|marshag,skillb,multip|||一座城多一个高科技岗位，会带出大约五个别的岗位：律师、教师、服务员。|local labor market/local labor markets/local multiplier/place-based
+hsiehm|住房管制的代价|2019|谢长泰、莫雷蒂|证|争|alonso,misall|||好工作在旧金山，可是那里不让盖房，人只好留在生产率低的地方。他们算的损失很大，后来有人指出算错了一步，数字小得多。|zoning/land use regulation/housing supply/rent control
+quants|量化空间模型|2015|阿尔费尔特、雷丁、施图姆、沃尔夫|论|法|eatonk,krugg,alonso,natexp||地|柏林墙立起来，地价的高峰挪了位；墙倒了，又挪回来。用这一起一落，量出了“靠近人”值多少钱。|quantitative spatial/spatial equilibrium/spatial model
+rail|铁路的价值|2018|唐纳森|证|律|eatonk,fogel,gravity||史|英属印度的铁路一通，两地的盐价就靠拢，地里的收入涨了约一成六。没修成的线路，什么也没变。|railroad/railroads/railway/transportation infrastructure/roads/highway
+night|夜光测增长|2012|亨德森、斯托里加德、韦尔|证|法|gdp||地|统计局会说谎，灯不会。从卫星上看夜里有多亮，就能猜出一个地方长了多快。|night lights/nighttime lights/satellite
+special|经济特区|1980|中国政府等|制|策|marshag||政|在一个渔村边上画一条线，线里面用另一套规矩。深圳四十年长到一千七百多万人。别处照画的线，多数没有长出城来。|special economic zone/special economic zones/enterprise zone
+exprk|引进大工厂|2010|格林斯通、霍恩贝克、莫雷蒂|证|律|marshag,did,tiebout|||两个县抢一家大厂，一个赢了，一个差一点。五年后，赢的那个县里原有的工厂，生产率高出百分之十二。|million dollar plant/agglomeration spillovers/tax incentives
+cong|拥堵费|1959|维克里|论|策|pigou||工|地铁上班高峰该涨价，马路也一样。伦敦、斯德哥尔摩真收了，车少了两成。纽约拖到2025年1月才开始。|congestion/traffic/congestion pricing

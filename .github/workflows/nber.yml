@@ -1,0 +1,22 @@
+name: 更新行情
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tools/nber.py', 'data/gupiao.txt', '.github/workflows/nber.yml']
+permissions:
+  contents: write
+concurrency: { group: nber, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/nber.py
+      - name: 提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nber.json && git diff --cached --quiet && exit 0
+          git commit -m "更新行情：NBER 元数据 $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1

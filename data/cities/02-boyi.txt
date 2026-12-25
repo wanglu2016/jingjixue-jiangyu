@@ -1,0 +1,24 @@
+sunbin|田忌赛马|-340|孙膑|古|理|||>数|用下马对上马，上马对中马，中马对下马，输一场赢两场。没有一个动作天生就好，只看对方怎么出。|
+cournot|古诺均衡|1838|古诺|新|模|demand||数|两家矿泉水厂，各自猜对方产多少，再定自己产多少。这是纳什均衡早了一百一十二年的一个特例。|cournot/oligopoly/duopoly
+bertr|伯特兰悖论|1883|伯特兰|新|争||cournot|数|若比的是价格而不是产量，只要两家，价格就会一路杀到成本。竞争者要多少个才算够？也许两个就行。|bertrand/price competition
+minimax|极小极大定理|1928|冯·诺依曼|论|模|||数|两人零和的游戏里，总有一种出法，能保证自己最坏也不会太坏。扑克里的诈唬，第一次有了数学。|zero-sum/minimax
+games|博弈论与经济行为|1944|冯·诺依曼、摩根斯坦|论|理|minimax,cournot,sunbin|walras|数|经济不是人和自然的较量，而是人和人的较量。六百多页的书，想给社会科学换一副数学骨架。|game theory/game-theoretic
+nash|纳什均衡|1950|纳什|论|模|games,cournot||数,>生,>计,>政|每个人都已经对别人的做法作出了最好的回应，谁也不想单独改变。论文只有一页多，二十一岁写的。|nash equilibrium/nash equilibria
+bargain|纳什讨价还价|1950|纳什|论|模|games,indiff||数|两个人分一块蛋糕，不必描写怎么吵，只要列出公平的几条要求，答案就只剩一个。|nash bargaining/bargaining
+prison|囚徒困境|1950|弗勒德、德雷舍、塔克|论|争|nash|hand|>政,>生|两个人各自选了对自己最好的，结果两个人都更糟。看不见的手，有时会把人推下坑。|prisoner's dilemma/prisoners' dilemma/cooperation
+schell|焦点|1960|谢林|论|理|nash|||约在纽约见面却忘了说地点，多数人会去中央车站，中午十二点。规则没告诉你的，习惯会告诉你。|focal point/coordination game/coordination failure
+vickrey|第二价格拍卖|1961|维克里|论|模|games||>计|出价最高的人得标，只付第二高的价。于是说真话成了最好的策略，不必再猜别人。|auction/auctions
+galesh|稳定匹配|1962|盖尔、沙普利|论|模|games||数,>计|让一方依次提出邀请，另一方先留着最好的，最后一定没有两个人想一起私奔。它后来用在了医院、学校和肾脏上。|stable matching/matching market/school choice/deferred acceptance
+subgame|子博弈完美|1965|泽尔滕|论|模|nash|||“你敢进来我就同归于尽”，真到那一步他不会动手，所以吓不住人。均衡里要剔除不可信的威胁。|subgame perfect/credible threat
+bayes|不完全信息博弈|1967|海萨尼|论|模|nash|||不知道对手是谁怎么办？先让“自然”掷一次骰子决定他的类型。不确定就变成了可以计算的风险。|incomplete information/bayesian nash/private information
+folk|无名氏定理|1971|弗里德曼（詹姆斯）等|论|模|nash,subgame|prison||只要天天见面、又看重将来，合作就能守住。麻烦是，几乎什么结果都能守住。没人记得谁先证明的，所以叫无名氏。|repeated game/folk theorem/reputation
+mechd|机制设计|1972|赫维茨|论|理|games,hayekp,lange|||不问“这套规则会得到什么”，倒过来问“想要这个结果，该定什么规则”。经济学从看病变成了造药。|mechanism design/implementation theory
+ess|演化稳定策略|1973|梅纳德·史密斯、普赖斯|论|模|nash||生|鹰和鸽不会算计，只会繁殖，结果却落在纳什均衡上。不需要理性，只要淘汰。|evolutionary game/evolutionarily stable
+revelp|显示原理|1979|迈尔森等|论|模|mechd,bayes|||任何规则能做到的，都能用一套“直接让大家说真话”的规则做到。设计者的搜索范围一下子小了。|incentive compatible/incentive compatibility/revelation principle
+myersona|最优拍卖|1981|迈尔森|论|模|vickrey,revelp|||卖家想赚最多，就该设一个底价，哪怕冒着卖不出去的险。今天每一次网页广告的拍卖，背后都有它。|optimal auction/reserve price
+myersat|双边交易不可能|1983|迈尔森、萨特思韦特|论|模|revelp,bargain|coase||买家和卖家各藏着底价，就没有任何办法保证每一桩该成的买卖都成。科斯的乐观到此为止。|bilateral trade/inefficient bargaining
+tourn|重复囚徒困境竞赛|1984|阿克塞尔罗德|论|法|folk,prison,ess||政|请各路专家交程序来比赛，赢的是最短的一个：先合作，然后对方怎么做我就怎么做。|tit for tat/evolution of cooperation
+globalg|全局博弈|1993|卡尔松、范达默|论|模|bayes,schell|||两种结果都可能时，只要各人看到的消息有一点点误差，结局就变成唯一的。后来用来解释挤兑和货币攻击。|global game
+spectrum|频谱拍卖|1994|米尔格罗姆、威尔逊、麦卡菲|论|策|vickrey,myersona,mechd||>工|空气中的电波怎么卖？多轮同时加价，让出价者看着别人学习。美国头几年就卖了上百亿美元。|spectrum auction/combinatorial auction
+kidney|肾脏交换|2004|罗思、桑梅兹、云韦尔|论|策|galesh,mechd||>医|妻子想捐给丈夫却配不上，隔壁也有一对。把他们连成环、连成链，不花一分钱，每年多活下来许多人。|kidney exchange/organ
+persuade|贝叶斯劝说|2011|卡梅尼察、根茨科|论|模|bayes,signal,cheap||统|检察官不能撒谎，但可以决定查什么。只挑选证据的形状，就能让法官多判一些有罪。|bayesian persuasion/information design

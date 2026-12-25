@@ -1,0 +1,21 @@
+aristj|分配的正义|-330|亚里士多德|古|理|||哲|平等的人该得平等的份，不平等的人该得不平等的份。争的从来不是这句话，是哪一种差别才算数。|
+buhuan|不患寡而患不均|-480|孔子|古|理|||哲|《论语·季氏》里的话。后人为“均”字争论：是人人一样多，还是各得其分？|
+juntian|均田|485|李安世、北魏孝文帝|古|策|buhuan,gibbon|||按人口分田，老了死了还给官府。它在北魏到唐中叶断续实行了近三百年，直到人口和买卖把它冲垮。|land reform/land redistribution/land distribution
+ricarent|地租论|1817|李嘉图|典|理|malth,labval|||粮食贵不是因为地租高，地租高是因为粮食贵。人越多，耕到越坏的地，好地的主人什么也不干就更富。|land rent/rents
+marxsur|剩余价值|1867|马克思|马|理|labval,ricarent|hand|哲|工人半天就挣出了自己的工钱，剩下半天在给老板干。利润不是等来的，是占来的。|labor share/labour share/class
+george|单一地税|1879|亨利·乔治|典|策|ricarent|marxsur||地是老天给的，地价是大家抬的，所以只对土地收税，别的都免。大富翁游戏的前身就是宣传这个的。|land tax/land value tax/property tax/property taxes
+paretol|帕累托分布|1896|帕累托|新|律|||统,>物|各国各代的税单画出来，富人那一段是同一种斜线：越往上人越少，少得很有规律。|pareto distribution/power law/income distribution/wealth distribution
+gini|基尼系数|1912|基尼|新|法|paretol||统|把一条弯曲的线和一条直线之间的面积，压成零到一之间的一个数。|gini/inequality measures/measuring inequality
+kuznets|库兹涅茨曲线|1955|库兹涅茨|新|律|gini,gdp|marxacc||刚工业化时差距拉大，后来又缩小。他自己说这里面百分之五是数据，百分之九十五是猜测。|kuznets curve/inequality and growth
+rawls|无知之幕|1971|罗尔斯|制|理|eu,aristj|pareto|哲|若不知道自己会生在谁家，你会选什么样的社会？他说，会选最倒霉的人过得最好的那一个。经济学家为此算了几十年。|redistribution/preferences for redistribution/distributive justice
+nozick|程序的正义|1974|诺齐克、哈耶克|芝|理|locke|rawls|哲|一百万人自愿掏钱看一位球星打球，他因此富了。哪一步不公平？若没有，凭什么说结果不公平？|
+sencap|能力方法|1985|阿马蒂亚·森|制|理|rawls|gdp|哲|给坐轮椅的人和能跑的人同样多的钱，他们能过的日子并不一样。要看人能做到什么，不是有多少。|capability approach/capabilities/human development/multidimensional poverty
+atkin|阿特金森指数|1970|阿特金森|凯|法|gini,eu,pareto|||任何一个不平等的数字，背后都藏着一个判断：你有多在乎底层。他把这个判断明明白白写成了一个参数。|atkinson/inequality aversion
+fpov|贫困线|1901|朗特里|制|法|engel||社|他在约克城一家家敲门，算出维持体力最少要花多少钱，发现近三成的人达不到。穷，第一次有了一条线。|poverty line/poverty/poverty rate
+eitc|劳动所得抵税|1975|弗里德曼的设想、美国国会|芝|策|mirr,fpov,rctd|||干活才给补贴，多干多给，到顶再慢慢收回。它让单身母亲上班的多了，两党都喜欢，原因不同。|earned income tax credit/eitc/tax credit/in-work
+sbtcdeb|头部百分之一|2003|皮凯蒂、赛斯|证|律|paretol,kuznets,gdp|kuznets||拿一百年的税单来数：最富的百分之一，1928年拿走近四分之一的收入，中间降了下去，2007年又回来了。|top income/top incomes/top one percent/top 1/income concentration
+piketty|r大于g|2013|皮凯蒂|制|争|sbtcdeb,marxacc|kuznets|史|钱生钱的速度若一直快过经济增长，继承来的财产就会压过挣来的。书卖了几百万册，读完的少得多。|wealth inequality/wealth concentration/inheritance/return on capital
+china2|中国的城乡之差|2007|拉瓦雷、陈少华、李实等|证|律|gini,lewis|||收入差距的四五成，可以由户口本上的“城”和“乡”两个字解释。同一时期，几亿人离开了贫困线。|rural-urban/urban-rural/hukou/china
+elephan|大象曲线|2013|米拉诺维奇、拉克纳|证|律|sbtcdeb,stolp,kuznets|||把全世界的人从最穷排到最富，看二十年里谁涨得快：亚洲的中间层是象背，富国的下层是象鼻弯下的低处，最富的人翘在鼻尖。|global inequality/world income distribution
+laborsh|劳动份额下降|2014|卡拉巴布尼斯、奈曼、奥托等|证|律|marxsur,superst|kaldorf||国民收入分给工人的那份，几十年里在许多国家都掉了几个点。是机器便宜了，是巨头大了，还是算法有问题？|decline of the labor share/falling labor share/labor's share/factor shares
+hank2|财富的边际消费倾向|2014|卡普兰、维奥兰特|证|律|modig,aiyag,mental|modig||约三分之一的美国家庭月光，其中多半有房有养老金，只是手头没钱。给他们发一百块，马上花掉一大截。|hand-to-mouth/marginal propensity to consume/liquidity constraint/liquidity constraints

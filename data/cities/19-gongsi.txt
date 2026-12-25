@@ -1,0 +1,20 @@
+venice|复式记账|1494|帕乔利|古|法|||数|每一笔钱都记两遍，一进一出，最后必须相等。威尼斯商人的习惯被一位修士写成书，公司从此能看清自己。|accounting/disclosure/financial reporting
+shanxi|票号|1823|日升昌|古|策|jiaozi|||一张纸从平遥走到广州，就能取出银子。掌柜有身股，不出钱也分红；不许带家眷，算是抵押。|payments/remittances
+divorce|所有与控制分离|1932|伯利、米恩斯|制|律|venice||法|大公司的主人是成千上万互不相识的股东，真正说了算的是经理。他们统计了美国最大的二百家公司。|ownership and control/corporate governance/ownership structure/board of directors/blockholder
+mm|莫迪利安尼–米勒定理|1958|莫迪利安尼、米勒|新|模|arrowd|||公司借钱还是卖股票，一点不影响它值多少：蛋糕切成四块还是八块，还是那个蛋糕。前提是没有税、不破产、大家都知道一样多。|capital structure/leverage/modigliani
+trade|权衡理论|1973|克劳斯、利岑伯格|新|模|mm|mm||债的利息能抵税，借多了又怕破产。最好的负债，就停在两边扯平的地方。可很多最赚钱的公司偏偏不借钱。|bankruptcy/financial distress/debt financing/corporate debt
+peck|啄食顺序|1984|迈尔斯、马伊卢夫|论|理|lemons,mm,signal|trade||一说要发新股，股价就跌，因为大家猜你觉得自己太贵了。所以公司先用自己的钱，再借，最后才卖股票。|equity issuance/seasoned equity/external finance/internal funds
+fcf|自由现金流问题|1986|詹森|芝|理|incomplm,divorce,moralh|||经理手里钱多了就想盖大楼、买公司。让公司背上债，他每年都得把钱交出来，自然就老实了。|free cash flow/executive compensation/ceo pay/ceo/ceos/managerial incentives
+takeov|控制权市场|1965|曼恩|芝|理|divorce|||公司管得差，股价就低，低了就有人来买下它，换掉经理。不必真的来，怕他来就够了。|takeover/takeovers/leveraged buyout/private equity/hostile
+ipo|新股折价|1986|罗克、里特|论|争|lemons,emh|||新股上市头一天平均涨一成多，等于公司把钱送给了别人。为什么心甘情愿？答案有十几种。|ipo/ipos/initial public offering/initial public offerings/going public
+vc|风险投资|1995|勒纳、贡珀斯、卡普兰|证|律|incomplc,entre|||钱分几次给，做不到就换人。十家里死七家，靠剩下的一两家赚回来。硅谷的合同，几乎是照着不完全合同理论写的。|venture capital/startups/start-ups/startup
+diamd|挤兑模型|1983|戴蒙德、迪布维格|论|模|schell,moralh,bageh|||银行借短放长，本来是好事；可只要大家都怕别人先跑，最稳健的银行也会一天倒掉。存款保险，治的是这个怕。|bank run/bank runs/deposit insurance/runs/liquidity risk
+delegm|受托监督|1984|戴蒙德|论|理|lemons,stigcred|||一万个存款人各自去查一家工厂太傻，不如雇一家银行去查。银行就是替大家盯着借款人的那双眼睛。|financial intermediation/financial intermediary/financial intermediaries/bank lending/relationship lending/banks/banking
+kinglev|金融发展与增长|1993|金、莱文、拉詹、津加莱斯|证|律|entre,solow,bageh|||银行和股市早几十年就发达的国家，后来长得更快。更说明问题的是：越缺钱的行业，沾光越多。|financial development/finance and growth/financial deepening
+bernkb|银行倒闭与大萧条|1983|伯南克|凯|律|friedsw,keynes|friedsw|史|钱少了还只是一半。银行一倒，谁信得过、谁信不过的那份记忆也没了，好企业借不到钱。他凭这个得了2022年的奖。|banking crisis/banking crises/banking panics/credit crunch/credit supply
+tbtf|大而不能倒|1984|美国货币监理署|制|争|diamd|bageh|政|赢了归自己，输了归大家，谁都会往大里赌。救不救伊利诺伊大陆银行，是头一回。|too big to fail/bailout/bailouts/systemic risk/systemically important
+basel|巴塞尔协议|1988|十国集团|制|策|tbtf,mm,moralh||法|放一百块钱的贷款，自己至少要有八块。这个“八”没有多少道理，2008年以后一加再加。|bank capital/capital requirements/capital regulation/bank regulation/macroprudential
+subpri|次贷与影子银行|2009|戈顿、梅特里克、米安、苏菲|证|律|diamd,finacc,minsky,tbtf|||没有人在柜台前排队，挤兑发生在隔夜借款的屏幕上。越是收入没涨、房贷猛涨的地方，后来摔得越重。|subprime/shadow banking/mortgage/mortgages/securitization/foreclosure/household debt
+schula|信贷繁荣是警报|2012|舒拉里克、泰勒（阿兰）|证|律|minsky,kinglev,friedsw|kinglev|史|翻了十四国一百四十年的账：预告金融危机的，不是财政赤字，是私人借债涨得太快。|credit growth/credit cycle/credit cycles/household leverage
+svb|手机上的挤兑|2023|硅谷银行的储户们|证|争|diamd,subpri,tbtf|basel|计|一天之内，四百二十亿美元从手机上转走了，第二天本来还要走一千亿。从前要排队，现在只要一个群聊。|deposit/deposits/uninsured depositors
+esg|股东还是社会|1970|弗里德曼、哈特、津加莱斯|芝|争|divorce,hand|||弗里德曼说：公司的社会责任就是赚钱。五十年后哈特反问：股东自己若在乎空气，公司为什么只准替他赚钱？|corporate social responsibility/esg/socially responsible/stakeholder

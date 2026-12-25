@@ -1,0 +1,21 @@
+shangy|农战|-356|商鞅|古|策|||政|想让全国人都去种地和打仗，就把别的出路堵死：重关市之赋，商人自然少了。最早的产业政策，也最狠。|
+wangan|青苗法|1069|王安石|古|策|cangp|cangp|政|春天官府借钱给农民，秋天还，收息两成。本意是挤走放债的大户，层层摊派以后，不想借的人也得借。|agricultural credit/rural credit/usury
+quesnay|经济表|1758|魁奈|古|模||merc|医|这位宫廷医生把钱在地主、农民、工匠之间的流动画成了血液循环。只有土地生出新的财富，所以别管它，让它去。|physiocra
+utopia|乌托邦|1516|莫尔|古|理|||哲|岛上没有钱，每人每天干六小时活，黄金用来打尿盆。他是英国的大法官，写书的时候，羊正在吃人。|
+marxplan|剥削与社会主义|1848|马克思、恩格斯|马|理|utopia|hand|哲,>政|把工厂收归大家所有，按计划生产，生产的混乱就会结束。二十三页的小册子，改写了此后一个半世纪的地图。|socialism/socialist/communism/communist
+mises|计算不可能|1920|米塞斯|芝|争|marg|marxplan||没有市场就没有价格，没有价格，计划者连铁路该用铁还是用铂金都算不出来。一场辩了七十年的官司，由他开头。|economic calculation
+barone|计划者的方程|1908|巴罗内|新|模|walras|||瓦尔拉斯的联立方程，理论上也可以让一个部门来解。他自己补了一句：要真去算，根本算不过来。|central planning/planned economy/planner
+lange|市场社会主义|1936|兰格、勒纳|马|模|barone,walras|mises||让厂长照着价格办事，让计划局像拍卖师那样调价格，社会主义也能有效率。经济学家的数学，反过来替计划说了话。|market socialism
+stalinp|五年计划|1928|苏联国家计委|马|策|marxplan,barone,shangy||政|先造机器，再造别的；农民的粮食低价收走，换成工厂。十几年里钢产量涨到四倍多，也饿死了几百万人。|soviet/soviet union/collectivization/five-year plan
+hayekr|知识的分散|1937|哈耶克|芝|理|mises|lange||知识不是一堆可以交上去的报表，是此时此地某个人才晓得的门道。计划的毛病不在算得慢，在根本拿不到数。|
+kornai|短缺经济|1980|科尔奈|制|理|lange,keynes,moralh||政|排队不是哪里出了错，是这套制度天生如此：厂子亏了有人兜底，就永远在伸手要材料。他叫它“软预算约束”。|soft budget constraint/shortage/shortages
+kantor|线性规划|1939|康托罗维奇、丹齐格|马|法|barone||数,工|一家胶合板厂问他怎么切板子最省料。他的答案里冒出一组“影子价格”，在苏联，这个词不太好说出口。|linear programming/shadow price/shadow prices
+baochan|包产到户|1978|小岗村、林毅夫|制|策|marshs,moralh|stalinp|政|交够国家的，留足集体的，剩下都是自己的。六年里农业产出涨了四成多，林毅夫估算，将近一半来自这一改。|household responsibility/decollectivization/agricultural reform
+shuangg|双轨制|1985|莫干山会议、张维迎、华生等|制|策|kornai,scissors,gersch||政|计划内一个价，计划外一个价，让新的长大，再把旧的吃掉。少了休克，多了倒爷。|dual-track/gradualism/economic reform/economic reforms/market reform
+shock|休克疗法|1990|萨克斯、巴尔采罗维奇|证|争|wcons,kornai|shuangg|政|价格一夜放开，工厂尽快卖掉。波兰摔了一跤后站了起来，俄罗斯摔得很重。是药错了，还是病不同？|shock therapy/transition economies/transition economy/post-communist/transition countries/transition
+yinga|地方竞争|2007|周黎安、李宏彬、钱颖一、许成钢|制|模|shuangg,relat,tiebout||政|谁的省长得快，谁就升得快。于是几百个市长像几百个总经理一样抢项目。桥修得多，债也欠得多。|local officials/political promotion/local government/regional competition/fiscal decentralization
+songz|像中国那样增长|2011|宋铮、斯托尔斯莱滕、齐利博蒂|论|模|misall,lewis,feldh,kornai|solow||好企业借不到钱，只能自己攒；差企业靠银行活着。所以中国一边高增长，一边把钱借给美国。|growing like china/chinese economy/state-owned enterprises/china's growth
+landf|土地财政|2012|陶然、周飞舟、刘守英等|制|律|george,yinga,alonso||政|低价给工厂，高价给楼盘，差价拿去修路。二十年里它盖起了中国的城市，也把它们拴在房价上。|land sales/local government debt/land finance
+hosen|供给侧与国企|2015|谢长泰、宋铮|证|律|misall,songz,kornai||政|抓大放小以后，小厂关掉或卖掉，留下的大国企生产率追上来不少，但资本的回报仍然低一截。|privatisation/state-owned firms/privatized
+cybers|计算机能不能做计划|2017|相关争论|制|争|hayekr,lange|hayekr|计|平台每秒钟都在给几百万件商品定价，这算不算一种计划？反对的人说：它算得出来，正因为外面还有市场。|digital economy/big data
+newidp|产业政策归来|2023|尤哈斯、莱恩、罗德里克|证|争|hurug,list,arrowinn,krugt|wcons|政|芯片、电池、疫苗：全世界一年推出的产业政策，2010年代末以来翻了几倍。新的研究不再问该不该，改问怎样做才不糟。|industrial policies/industrial policy

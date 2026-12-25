@@ -1,0 +1,22 @@
+wulu|货币的起源|-330|亚里士多德|古|理|useex|||换东西总要碰巧，于是大家约定拿一样东西当中间人。他又说，钱生钱最不自然，因为钱是拿来花的。|commodity money/money as a medium/medium of exchange
+danqi|子母相权|-524|单旗|古|理||||周景王要废小钱铸大钱，单穆公说：大钱是母，小钱是子，轻重要配着用，只留一种，百姓就没法找零。|
+gresh|劣币驱逐良币|1360|奥雷姆、格雷欣|古|律||||成色足的银币被人藏起来，磨薄了的满街跑。奥雷姆说得最早，钱也不归君主一个人，是大家的。|debasement/coinage/currency debasement
+jiaozi|交子|1024|北宋朝廷|古|策|danqi|||铁钱太重，成都的商人先开出纸条，官府接了过去。世界上最早的官办纸币，后来也最早尝到滥发的滋味。|paper money/fiat money
+baochao|宝钞与烂纸|1375|明太祖|古|策|jiaozi||政|不许用金银，只许用纸。没有准备金，也不收旧钞，几十年里跌到面值的百分之一以下。百姓改用了银子。|hyperinflation/seigniorage
+bodin|白银与物价|1568|博丹、阿斯皮利奎塔|古|律|gresh||史|西班牙的物价一百年涨了几倍。有人怪商人贪心，博丹说：是美洲的银子来得太多了。|price revolution/silver
+hthorn|纸币信用论|1802|桑顿|典|理|humef|||战时英格兰银行停止兑换金子，纸币照样能用，只要管住数量。中央银行该怎么当，他写得比谁都早。|
+bageh|最后贷款人|1873|白芝浩|典|策|hthorn|||恐慌时，央行要敞开借，收高利息，只认好抵押。这条规矩一百多年来每次危机都有人翻出来。|lender of last resort/central bank liquidity/discount window
+wicks|自然利率|1898|维克塞尔|新|理|marg,hthorn|||银行收的利息若低于做生意的正常回报，大家就都来借，物价一直往上走。央行的活，就是猜那个看不见的数。|natural rate of interest/natural interest rate/r-star/r*/neutral rate/real interest rate
+fisherq|交易方程式|1911|费雪|新|模|humef||物|钱的数量乘以转手的次数，等于物价乘以买卖的数量。一个恒等式，被人当成因果用了一百年。|quantity theory/velocity/money demand
+fishere|实际利率|1930|费雪|新|理|fisherq|||存一年给你五厘，物价涨了三厘，你其实只赚两厘。人们看见的常常是前面那个数。|fisher effect/nominal interest/money illusion
+liqp|流动性偏好|1936|凯恩斯|凯|理|fisherq|wicks||利息不是奖励你省钱，是奖励你肯放下现金。利率低到底，大家宁可抱着钱，再印也没用。|liquidity trap/zero lower bound/liquidity preference/effective lower bound
+fried|货币主义|1956|弗里德曼|芝|理|fisherq|liqp||通货膨胀不论何时何地都是一种货币现象。他劝央行别耍聪明，每年固定多印一点就好。|monetarism/monetarist/money supply/money growth/monetary aggregates
+friedsw|美国货币史|1963|弗里德曼、施瓦茨|芝|律|fried|keynes|史|1929到1933年，美国的货币少了三分之一。大萧条不是市场疯了，是美联储睡着了。四十年后，伯南克替美联储道了歉。|monetary history/great depression/bank failures
+moneys|搜寻货币模型|1989|清泷信宏、赖特|论|模|wulu,search,schell|arrowd||在什么都齐全的模型里，根本用不着钱。要让纸片有价值，得先让人碰面难、又信不过彼此。|monetary search/search-theoretic/money and payments
+rules|规则还是相机抉择|1977|基德兰德、普雷斯科特|芝|理|lucasc,subgame|phill||老师说期末要考，学生就用功；到了那天，考不考其实一样，学生早料到了。说话算数，得先绑住自己的手。|time consistency/time-inconsistency/commitment/rules versus discretion/credibility
+barrog|央行独立|1985|罗戈夫|论|策|rules||政|请一个比老百姓更讨厌通胀的人来管印钞机，并且不许政客碰他。独立性高的国家，通胀确实低，至少在富国如此。|central bank independence/central bank credibility
+taylor|泰勒规则|1993|泰勒|凯|策|rules,wicks,kydrec|fried||通胀每高一个点，利率就得加超过一个点。一条算式，把格林斯潘头几年的动作描得八九不离十。|taylor rule/interest rate rule/monetary policy rule/monetary policy rules
+inflt|通胀目标制|1990|新西兰储备银行|制|策|barrog,wicks|||先把数字告诉全国：百分之零到二。做不到，行长要说明理由。那个“百分之二”，差不多是当时随口定下来的。|inflation target/inflation targeting/inflation targets
+qe|量化宽松|2001|日本银行、伯南克|凯|策|liqp,friedsw,bageh|taylor||短期利率已经是零，就去买长期的债券。伯南克打趣说：它在实践中管用，理论上却不管用。|quantitative easing/asset purchases/unconventional monetary policy/large-scale asset
+cbdc|央行数字货币|2020|巴哈马央行、中国人民银行等|制|策|jiaozi,moneys,fisherq||计|让每个人在央行直接有个账户，会不会把银行的存款抽干？试点了几十国，真正爱用的人还不多。|digital currency/cbdc/stablecoin/stablecoins
+bitco|比特币|2008|中本聪|芝|策|nozick,gresh,hayekp|barrog|计|没有银行，没有国王，只有一本人人抄一份、谁也改不了的账。它想当钱，结果当了一种赌得很大的资产。|bitcoin/cryptocurrency/cryptocurrencies/blockchain

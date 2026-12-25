@@ -1,0 +1,151 @@
+#货币
+货币供应量|money supply/money growth/money demand/monetary aggregates/money stock/monetarism/monetarist
+通货膨胀|inflation/disinflation
+恶性通胀|hyperinflation/high inflation/seigniorage
+利率|interest rate/interest rates
+货币政策|monetary policy/monetary policies
+央行|central bank/central banks/federal reserve
+通胀目标|inflation target/inflation targets/inflation targeting
+量化宽松|quantitative easing/asset purchases/unconventional monetary policy/unconventional monetary policies/zero lower bound/effective lower bound/liquidity trap/forward guidance
+通胀预期|inflation expectations/expected inflation
+加密货币|bitcoin/cryptocurrency/cryptocurrencies/blockchain/stablecoin/stablecoins/digital currency/digital currencies/cbdc
+#周期与危机
+商业周期|business cycle/business cycles
+失业|unemployment
+自然失业率|natural rate of unemployment/nairu/phillips curve
+理性预期|rational expectations
+不确定性|uncertainty
+财政政策|fiscal policy/fiscal policies/fiscal stimulus/fiscal multiplier/fiscal multipliers/fiscal consolidation/fiscal expansion
+政府赤字|budget deficit/budget deficits/deficits/government deficit
+金融危机|financial crisis/financial crises/banking crisis/banking crises
+大衰退|great recession/global financial crisis
+房价|house prices/housing prices/house price/housing price/home prices/housing market/housing wealth
+家庭债务|household debt/mortgage/mortgages/mortgage debt/household leverage/foreclosure/foreclosures
+价格粘性|sticky prices/price stickiness/price rigidity/price rigidities/nominal rigidities/menu costs/sticky price
+技术冲击|technology shock/technology shocks/productivity shock/productivity shocks
+疫情|covid-19/covid/pandemic/lockdown/lockdowns/epidemic
+#国际
+汇率|exchange rate/exchange rates
+固定汇率|fixed exchange rate/fixed exchange rates/exchange rate regime/exchange rate regimes/pegged/currency board/target zone
+资本流动|capital flows/capital inflows/capital inflow/capital mobility/capital controls
+经常账户|current account/current accounts/trade balance/trade deficit/trade deficits/global imbalances
+购买力平价|purchasing power parity/law of one price
+主权债务|sovereign debt/sovereign default/external debt/debt crisis/debt relief/sovereign risk
+欧元区|euro area/eurozone/monetary union/currency union/emu/european monetary union
+关税|tariff/tariffs
+贸易自由化|trade liberalization/trade openness/free trade/trade reform/trade reforms
+外商投资|fdi/foreign direct investment/multinational/multinationals
+价值链与外包|global value chain/global value chains/offshoring/outsourcing/supply chain/supply chains
+移民|immigration/immigrant/immigrants/migration/migrants/refugees/refugee
+中国|china/chinese
+转轨国家|transition economies/transition countries/transition economy/russia/soviet/eastern europe/privatization
+#金融
+股票收益|stock returns/stock return/expected returns/equity returns/stock prices/stock price
+股权溢价|equity premium/risk premium/risk premia/equity risk premium
+泡沫|bubble/bubbles
+资本结构|capital structure/leverage/corporate debt/debt financing
+公司治理|corporate governance/ownership structure/board of directors/executive compensation/ceo pay/ceo compensation
+并购|mergers/merger/acquisition/acquisitions/takeover/takeovers
+风险投资|venture capital/startups/start-ups/startup/private equity
+银行信贷|bank lending/bank credit/credit supply/bank loans/bank capital/lending
+金融摩擦|financial frictions/collateral constraints/credit constraints/financial constraints/borrowing constraints/liquidity constraints
+流动性|liquidity
+共同基金|mutual fund/mutual funds/etf/etfs/index funds/hedge fund/hedge funds/passive investing
+信用评级与证券化|securitization/credit rating/credit ratings/subprime/shadow banking
+金融科技|fintech/mobile money/peer-to-peer/digital payment/digital payments/crowdfunding/bigtech/big tech
+绿色金融|esg/green bond/green bonds/climate risk/climate risks/socially responsible/transition risk
+#增长与发展
+经济增长|economic growth/gdp growth/output growth
+全要素生产率|total factor productivity/tfp/productivity growth
+资本积累|capital accumulation/capital stock
+创新|innovation/innovations
+专利|patent/patents/patenting/intellectual property
+贫困|poverty/poor households/extreme poverty
+现金补助|cash transfer/cash transfers/unconditional cash/conditional cash
+小额信贷|microfinance/microcredit/microloans
+外援|foreign aid/development aid/aid
+制度|institutions/institutional quality/property rights/rule of law
+殖民|colonial/colonialism/colonization/slave trade/slavery
+冲突|civil war/conflict/conflicts/violence/war/wars
+要素错配|misallocation/allocative efficiency/resource allocation
+城市化|urbanization/agglomeration/city size/cities/urban growth
+产业政策|industrial policy/industrial policies
+人口|population growth/demographic/fertility/population aging/population ageing/aging population
+#劳动
+工资|wages/wage
+最低工资|minimum wage/minimum wages
+工会|union/unions/unionization/unionized/collective bargaining/strikes/strike
+收入不平等|income inequality/wage inequality/earnings inequality/inequality
+财富不平等|wealth inequality/wealth concentration/wealth distribution
+技能偏向|skill premium/college premium/skill-biased/skilled labor/skilled workers
+自动化与机器人|automation/robot/robots/robotics/routine tasks/job polarization
+买方垄断|monopsony/monopsony power/labor market power/employer concentration/labor market concentration
+找工作|job search/search and matching/vacancies/unemployment duration
+失业保险|unemployment insurance/unemployment benefits/unemployment benefit
+居家办公|working from home/work from home/remote work/telework
+劳动份额|labor share/labour share/labor's share/factor shares
+女性就业|female labor/female labour/women's labor/women's employment/maternal employment/female employment/women's work
+在职培训|job training/on-the-job training/training/apprenticeship
+#家庭、健康与教育
+性别|gender/women/female
+种族|race/racial/black/blacks/white/minority/minorities
+婚姻|marriage/married/divorce/marital
+育儿|child care/childcare/parental leave/maternity leave/child penalty/motherhood
+教育回报|returns to education/return to education/returns to schooling/education premium
+学校质量|school quality/teacher quality/class size/teachers/school choice/charter schools/school spending
+学前教育|preschool/early childhood/head start/kindergarten/early education
+代际流动|intergenerational mobility/social mobility/economic mobility/upward mobility/intergenerational transmission/neighborhood/neighborhoods
+死亡率|mortality/life expectancy/survival
+心理健康|mental health/depression/anxiety/suicide/suicides/psychological distress
+医疗保险|health insurance/medicaid/medicare/insurance coverage
+医院与医生|hospital/hospitals/physician/physicians/doctors
+药物与阿片|opioid/opioids/prescription drug/prescription drugs/drug prices/pharmaceutical
+烟酒|smoking/cigarette/cigarettes/tobacco/alcohol/drinking
+#政府与公共
+税率|tax rate/tax rates/taxation/taxes/tax cuts/tax reform
+逃税避税|tax evasion/tax avoidance/tax haven/tax havens/profit shifting/tax compliance
+社会保障|social security/pension/pensions/retirement
+福利项目|welfare reform/welfare programs/food stamps/snap/afdc/tanf/safety net
+公共品|public goods/public good/free riding
+财政分权|decentralization/fiscal federalism/local governments/local government
+管制|regulation/regulations/deregulation
+选举|voting/voters/voter turnout/elections/election/electoral
+民主|democracy/democratization/democratic institutions
+腐败|corruption/bribery/bribes
+政治极化|polarization/populism/populist/political polarization
+媒体|media/newspapers/television/news coverage/internet/broadband
+犯罪|crime/crimes/criminal/incarceration/police/policing
+#产业与技术
+市场势力|market power/markups/markup/market concentration/monopoly
+竞争|competition
+反垄断|antitrust/competition policy/cartel/cartels/collusion
+拍卖|auction/auctions/bidding/bidders
+平台|platform/platforms/two-sided/network effects/network externalities
+信息技术|information technology/computers/computer use/it investment/ict
+人工智能|artificial intelligence/ai/machine learning/generative ai/large language models
+大数据与隐私|big data/privacy/personal data/data sharing
+广告|advertising/advertisements
+企业家|entrepreneurship/entrepreneurs/entrepreneur/entrepreneurial/new firms/firm entry
+管理方式|management practices/management quality/managers/managerial
+#环境
+气候变化|climate change/global warming/climate policy/climate policies
+碳价|carbon tax/carbon taxes/carbon price/carbon prices/carbon pricing/emissions trading/cap-and-trade/carbon emissions/co2 emissions
+气温与天气|temperature/temperatures/weather/rainfall/heat/drought
+空气污染|air pollution/air quality/particulate matter/pm2.5/pollution
+可再生能源|renewable/renewables/renewable energy/solar/wind power/electric vehicles
+油价|oil price/oil prices/oil shocks/oil price shocks/oil shock
+能源|energy prices/energy efficiency/energy consumption/electricity
+环境管制|environmental regulation/environmental regulations/environmental policy/clean air act
+自然灾害|natural disaster/natural disasters/hurricane/hurricanes/flood/floods/earthquake/disasters
+#行为与文化
+公平与利他|fairness/altruism/reciprocity/social preferences/inequality aversion/charitable giving
+风险厌恶|risk aversion/risk preferences/risk attitudes/risk tolerance
+损失厌恶|loss aversion/prospect theory/reference dependence/reference points/reference point
+自控与拖延|self-control/present bias/hyperbolic discounting/time preferences/patience/time preference
+助推|nudge/nudges/reminders/default options/automatic enrollment/defaults
+信念|beliefs/belief/misperceptions/overconfidence/memory
+叙事与情绪|narrative/narratives/sentiment/investor sentiment
+信任与社会资本|trust/social capital
+文化与宗教|culture/cultural/religion/religious/religiosity/social norms/gender norms
+幸福感|happiness/life satisfaction/subjective well-being/subjective wellbeing
+金融素养|financial literacy/financial education/financial knowledge

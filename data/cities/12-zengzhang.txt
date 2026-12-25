@@ -1,0 +1,24 @@
+malth|马尔萨斯陷阱|1798|马尔萨斯|典|理|||>生|粮食一担一担地加，人口一倍一倍地翻。每次变富都被多出来的嘴吃掉。他写下这句话时，陷阱正要被打破。|malthusian/malthus/population pressure
+hume|技艺的扩散|1752|休谟|古|理||merc||商业、手艺和自由一起生长，邻国富了对自己也有好处。他反对嫉妒邻居的繁荣。|
+marxacc|资本积累的规律|1867|马克思|马|理|marxsur,ricarent|||竞争逼着老板不断换机器，机器挤掉工人，利润率越来越薄。他预言这套制度会被自己的成功压垮。|capital accumulation
+ramsey|该存多少|1928|拉姆齐|新|模|marg||数|一个国家该为子孙省下多少？二十五岁的数学家算出一条规则。他说，给后代打折在道德上站不住。|optimal growth/optimal saving/intertemporal
+harrod|刀锋上的增长|1939|哈罗德、多马|凯|模|keynes|||存得多了会过剩，少了会过热，刚刚好的那条路窄得像刀锋。五年计划常拿它来算缺多少投资。|
+solow|索洛模型|1956|索洛、斯旺|新|模|mpl,ramsey|harrod||光堆机器，越堆越没用，最后停在一个水平上。长久的增长只能来自技术，而技术从哪来，模型没说。|solow/growth model/capital deepening/convergence
+resid|索洛余值|1957|索洛|新|法|solow||统|把美国四十年的增长拆开，机器只解释八分之一，剩下的叫技术进步。有人说，那是我们无知的度量。|total factor productivity/tfp/productivity growth/growth accounting
+kaldorf|卡尔多事实|1961|卡尔多|凯|律|resid|||工人和老板分到的比例、资本的回报，几十年大致不变。这六条“典型事实”，后来有几条不再成立。|stylized facts/balanced growth
+goldrule|黄金律|1961|费尔普斯|新|模|solow|||存太多和存太少一样傻：人人都在盖厂房，没人享受。有一个储蓄率，能让每一代都吃得最多。|golden rule/dynamic inefficiency/overaccumulation
+romer|内生增长|1990|罗默|论|模|solow,dixitst,arrowinn|solow||一把锄头只能一个人用，一张图纸可以给所有人用。想法不会用旧，所以增长不必停。|endogenous growth/ideas/knowledge spillover/knowledge spillovers
+lucash|人力资本与增长|1988|卢卡斯|芝|模|humcap,solow,hume|||聪明人聚在一起会让彼此更聪明。他说：一旦想起增长的问题，就很难再去想别的。|human capital accumulation/human capital externalities
+aghion|创造性破坏的增长|1992|阿吉翁、豪伊特|论|模|schump,romer|||每一项新发明都让旧的作废。所以竞争太少没人想创新，太多又没人创得起。|schumpeterian growth/growth through creative/innovation and competition
+gdp|国民收入核算|1934|库兹涅茨、斯通|凯|法|petty,wagner||统|大萧条里，没有人知道美国到底少生产了多少。库兹涅茨数出来：三年掉了一半。他同时提醒：这个数不等于幸福。|gross domestic product/national accounts/national income
+petty|政治算术|1676|配第|古|法|venice|||不用形容词，只用数字、重量和尺度来说话。他给英国估了一笔总账，也说过：劳动是财富之父，土地是财富之母。|
+convert|条件收敛|1991|巴罗、萨拉–伊–马丁|证|律|solow,kuznets|romer||穷的州追赶富的州，每年大约补上差距的百分之二。国与国之间也这样，前提是别的条件相似。|conditional convergence/income convergence/cross-country growth/growth regressions
+mankiw|增长的计量检验|1992|曼昆、罗默（大卫）、韦尔|证|模|solow,humcap,resid|romer||把教育加进索洛模型，各国贫富的差别能解释近八成。老模型没有死，只是缺了一个变量。|cross-country income/cross-country differences
+prodpar|生产率悖论|1987|索洛|新|争|resid||计|到处都看得见计算机，除了生产率的统计里。八年后数字终于上来了，2005年以后又下去了。|productivity slowdown/productivity paradox/information technology/computers
+gordon|增长到头了吗|2012|戈登|制|争|prodpar,resid,kaldorf|romer|史|自来水、电灯、抗生素只能发明一次。把1870到1970年那一百年当成常态，也许是错觉。|secular stagnation/slow growth/growth slowdown
+bloomi|点子越来越难找|2020|布卢姆、琼斯、范里南、韦布|证|律|romer,resid|romer||要让芯片继续每两年翻倍，需要的研究人员是七十年代初的十八倍。一样的增长，越来越贵。|research productivity/ideas getting harder
+gpt|通用技术|1992|布雷斯纳汉、特拉伊滕贝格、戴维|制|理|prodpar,lockin||史|电动机装进工厂三十年，产量才跳起来，因为要先拆掉围着蒸汽机盖的厂房。大发明总要等旧房子拆完。|general purpose technology/general purpose technologies/electrification
+unified|统一增长理论|2000|盖勒、韦尔|论|模|malth,solow,malthc,romer||史,生|想用同一套方程，把几千年的停滞、突然的起飞和后来的少生，一起讲完。|unified growth/transition from stagnation
+aigrow|AI与增长|2024|阿西莫格鲁、琼斯、阿吉翁等|论|争|gpt,romer,taskb,resid|gordon|计|若研究本身也能自动化，增长可能加速到没有上限；若只替代一小部分任务，十年也就多出不到百分之一。两种算法，都出自名家。|ai and growth/artificial intelligence and economic growth/transformative ai
+naturec|资源诅咒|1995|萨克斯、沃纳|证|律|solow,corrup,prebis|||石油多的国家，增长反而慢。不是油的错：钱来得太容易，工厂没人办，争抢的人多了起来。|resource curse/natural resources/oil wealth/dutch disease
+olg|代际交叠模型|1958|阿莱、萨缪尔森|新|模|ramsey|arrowd||每一代年轻人都把东西给老人，指望自己老了也有人给。这条没有尽头的链子，能让人人变好。养老金和国债，都站在它上面。|overlapping generations/overlapping-generations/intergenerational transfer

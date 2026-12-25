@@ -1,0 +1,20 @@
+ppp|购买力平价|1918|卡塞尔|新|理|humef|||同一个汉堡，在哪国都该值一样的钱。短期几乎从来不准，十几年拉长了看，又慢慢往那儿靠。|purchasing power parity/law of one price/real exchange rate/real exchange rates
+uip|利率平价|1923|凯恩斯|凯|理|fisherq|||借日元，存澳元，白赚利差？理论说汇率会把好处吃掉，数据说常常吃不掉，直到有一天一下子全吐出来。|interest parity/carry trade/forward premium/interest rate differential
+bretton|布雷顿森林体系|1944|怀特、凯恩斯|凯|策|ppp,keynes,warec||政|各国货币钉住美元，美元钉住黄金。怀特赢了，凯恩斯想要的世界货币没有成。这套体系撑到1971年。|bretton woods/international monetary system/imf
+triff|特里芬难题|1960|特里芬|凯|争|bretton|bretton||世界要用美元，美国就得一直往外送美元；送得多了，别人又怀疑它换不成金子。十一年后，尼克松关上了兑换的窗口。|reserve currency/international reserves/foreign reserves/reserve accumulation
+mundell|三元悖论|1963|蒙代尔、弗莱明|凯|模|islm,uip|bretton||汇率稳定、资本自由进出、自己定利率，三样只能挑两样。每个国家的外汇制度，都是这道选择题的答案。|trilemma/capital mobility/capital controls/fixed exchange rate/exchange rate regime/exchange rate regimes
+oca|最优货币区|1961|蒙代尔|凯|理|friedfl||政|什么样的几个国家该共用一种钱？人能搬家、遇事一起涨跌的。三十多年后，欧洲人没完全满足条件就开始用了。|currency union/monetary union/optimum currency/euro area/eurozone/common currency
+friedfl|浮动汇率|1953|弗里德曼|芝|理|hayekp|bretton||与其让全国的物价都改，不如只改一个价：汇率。就像夏令时，拨一下钟，比叫所有人改作息容易。|floating exchange rate/flexible exchange rate/flexible exchange rates/exchange rate flexibility
+dornb|汇率超调|1976|多恩布什|凯|模|muth,mundell|||物价动得慢，汇率动得快，于是汇率先冲过头，再慢慢退回来。上蹿下跳未必是疯了，也可能太讲理。|overshooting/exchange rate volatility/exchange rate/exchange rates
+meesr|汇率不可预测|1983|米斯、罗戈夫|证|争|ppp|dornb||拿最好的模型去猜一年后的汇率，还不如说“和今天一样”。四十年过去，仍没有人稳稳地赢过它。|exchange rate disconnect/exchange rate predictability/exchange rate forecasting
+krugcr|货币危机模型|1979|克鲁格曼、弗勒德、加伯|论|模|muth,triff|||外汇储备还没用完，危机就先来了：谁都知道最后会守不住，谁也不肯最后一个跑。|currency crisis/currency crises/speculative attack/speculative attacks/balance of payments crisis
+obst|自我实现的攻击|1994|奥布斯特费尔德|论|模|krugcr,schell|||基本面不坏也可能被攻破：大家都赌它守不住，守的代价就高到不值得守了。1992年英镑就这样退了出去。|self-fulfilling/multiple equilibria
+sin|原罪|1999|艾肯格林、豪斯曼|证|律|krugcr,oca|||穷国借外债只能借别人的钱。本国货币一贬，债就翻倍。亚洲1997年，许多好公司就是这样倒的。|original sin/currency mismatch/dollar debt/foreign currency debt/dollarization
+sovd|主权债务|1981|伊顿、格索维茨|论|模|folk,rules|||国家不还钱，没人能没收它。那为什么还肯还？怕以后借不到。可历史上赖过账的，过几年又借到了。|sovereign debt/sovereign default/debt crisis/external debt/debt relief
+lucasp|资本为什么不流向穷国|1990|卢卡斯|芝|争|solow|||照理说，印度的资本回报该是美国的五十八倍，钱应当哗哗地流过去。它没有。|capital flows/capital inflows/international capital flows/foreign direct investment/fdi
+feldh|储蓄与投资之谜|1980|费尔德斯坦、堀冈|证|争|solow|mundell||若资本真的全球自由流动，一国存多少和投多少就不该有关系。数据里两者几乎同进同退。|saving and investment/feldstein-horioka/current account/current accounts
+balsam|巴拉萨–萨缪尔森效应|1964|巴拉萨、萨缪尔森|新|模|ppp,mpl|||为什么穷国理发便宜？因为穷国工厂效率低，工资低，理发师的工资也跟着低。国家变富，理发先贵起来。|balassa/nontradable/nontraded/non-traded
+wcons|华盛顿共识|1989|威廉姆森（约翰）|芝|策|ricardo,friedfl,kydrec|prebis|政|管住赤字、放开贸易、卖掉国企，十条药方开给拉美。照做的国家，成绩参差不齐；中国没有照做，长得最快。|washington consensus/structural adjustment/stabilization program/privatization
+glut|全球储蓄过剩|2005|伯南克、卡巴列罗|凯|理|sin,wicks,triff|||亚洲和产油国攒了太多的钱，又没有放心的地方放，都去买美国国债，把全世界的利率压了下来。|saving glut/savings glut/global imbalances/safe asset/safe assets/convenience yield
+gfc2|全球金融周期|2013|雷伊|证|律|mundell,uip,minsky|mundell||华尔街一紧张，圣保罗和首尔的钱就往回跑。三元悖论也许只剩两难：想自己做主，就得管住资本。|global financial cycle/spillovers/international spillovers
+domcur|主导货币|2020|戈皮纳特、伊茨霍基、雷伊等|证|模|sticky,triff,oca|mundell||泰国卖货给巴西，账单上写的是美元。所以要紧的不是两国的汇率，是各自对美元的汇率。|dominant currency/invoicing/invoice currency/dollar dominance

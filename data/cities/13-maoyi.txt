@@ -1,0 +1,22 @@
+merc|重商主义|1664|托马斯·孟、柯尔贝尔|古|理|||政|卖出去的要多过买进来的，差额就是流进国库的金银。它被驳倒了无数次，又复活了无数次。|mercantilism/mercantilist/trade deficit/trade surplus/trade balance
+humef|价格–现金流动机制|1752|休谟|古|模||merc||金子流进来，物价就涨，东西卖不动，金子又流出去。想靠顺差一直攒金子，等于想把水堆成山。|gold standard/price-specie
+absol|绝对优势|1776|亚当·斯密|典|理|pin,hume|merc||在苏格兰用温室也能酿酒，花三十倍的力气。一个精明的家长，不会在家里做买来更便宜的东西。|gains from trade
+ricardo|比较优势|1817|李嘉图|典|模|absol|merc||就算葡萄牙样样都强，也该专心酿酒，把织布让给英国。最笨的国家也有它该做的事。经济学里少有的既正确又不显然的道理。|comparative advantage/ricardian
+list|幼稚产业保护|1841|李斯特|制|理|merc|ricardo|史|英国自己爬上了墙头，就把梯子踢开，劝别人自由贸易。小孩要先扶着走，工厂也是。|infant industry/protectionism/trade protection
+ho|要素禀赋|1933|赫克歇尔、俄林|新|模|ricardo,mpl|||人多的国家卖费人工的，地多的国家卖费土地的。买卖货物，等于悄悄买卖了工人和土地。|heckscher-ohlin/factor endowments/factor endowment
+stolp|斯托尔珀–萨缪尔森定理|1941|斯托尔珀、萨缪尔森|新|模|ho|absol||自由贸易让国家变富，却会让其中一群人实实在在变穷。两位作者写这篇时，编辑嫌它太伤自由贸易的心，退了稿。|stolper-samuelson/trade and wages/trade and inequality
+leont|里昂惕夫之谜|1953|里昂惕夫|新|争|io|ho||美国资本最多，可他一算，美国出口的东西反而更费人工。漂亮的理论碰上了第一笔账。|factor content
+viner|贸易创造与转移|1950|维纳|新|理|ricardo|||两国结成关税同盟，不一定是朝着自由贸易走了一步：原来向最便宜的第三国买，现在改买盟友的贵货了。|customs union/preferential trade/free trade agreement/trade agreement/trade agreements/regional trade
+gravity|引力方程|1962|丁伯根|新|律|||物|两国做多少生意，和两国的块头成正比，和距离成反比。物理学家见了会笑，可它几乎从不失手。|gravity model/gravity equation/bilateral trade
+krugt|新贸易理论|1979|克鲁格曼|论|模|dixitst,gvcfac|ho||德国卖车给法国，法国也卖车给德国。不是谁有优势，是量大才便宜，而人又喜欢花样多。|intra-industry trade/new trade theory/home market effect
+strat|战略性贸易政策|1985|布兰德、斯宾塞|论|争|krugt,cournot,list,nash|ricardo||给波音或空客发补贴，能从对手嘴里抢来利润。模型是对的，可是谁知道该补多少？作者自己也劝人别照做。|strategic trade/export subsidies/subsidies
+eatonk|多国李嘉图|2002|伊顿、科图姆|论|模|ricardo,gravity,ho||统|给每个国家抽一把生产率的签，再加上运费，比较优势就从两个国家推广到了一百个，正好长出引力方程。|quantitative trade/trade elasticity/trade costs
+melitz|异质企业贸易|2003|梅利茨|论|模|krugt,schump|||开放以后，最强的几家出口，最弱的几家倒闭，全国的平均生产率就上去了。每家企业自己一点没变。|heterogeneous firms/exporters/firm heterogeneity/exporter
+arkol|贸易利得有多大|2012|阿科拉基斯、科斯蒂诺、罗德里格斯–克莱尔|论|模|eatonk,melitz,harbtri|||各派模型吵了三十年，最后发现，只要知道进口占多少、弹性有多大，算出来的好处就一样。美国大约百分之一上下。|welfare gains from trade
+sparrow|关税大战|1930|斯穆特、霍利|制|策|list|ricardo|政|一千多位经济学家联名请胡佛总统不要签字，他签了。各国纷纷还手，几年里世界贸易缩掉约三分之二。|tariff/tariffs/trade war/trade wars/trade policy
+wto|从关贸总协定到世贸|1947|二十三国|制|策|ricardo,sparrow||法|每个国家单独看都想抬关税，大家一起抬都吃亏。于是坐下来，你降一点，我降一点，轮流走了八个回合。|gatt/wto/world trade organization/trade liberalization
+gvc|全球价值链|2006|格罗斯曼、罗西–汉斯伯格、安特拉斯|论|理|melitz,coasef,pin|absol||一部手机的零件走过几十个国家。今天各国交换的不是布和酒，是一道一道的工序。|global value chain/global value chains/offshoring/outsourcing/supply chain/supply chains
+chinash|中国冲击|2013|奥托、多恩、汉森|证|律|stolp,bartik,ho|ricardo||进口货涌进来，美国有些县的工厂关了门，人没有搬走，工作没有回来，十几年后还是那样。课本说调整很快。|china shock/import competition/chinese import
+tariff18|关税由谁付|2019|阿米蒂、雷丁、温斯坦、法伊格尔鲍姆等|证|律|sparrow,elastic,ramseyt|||2018年的关税几乎一分不差地加在了美国买家头上，外国卖家没有降价。大国压价的教科书道理，这次没有出现。|tariff pass-through/pass-through/2018 trade war
+fragm|地缘经济学|2024|克莱顿、马焦里、施雷格等|论|理|gvc,wto|ricardo|政|管道、芯片、清算系统，既是生意，也是拿捏别人的把手。买卖不再只看便宜，还要看靠不靠得住。|geoeconomic/geoeconomics/sanctions/geopolitical/fragmentation
+tarif25|对等关税|2025|美国政府|制|策|tariff18,merc|ricardo,arkol|政|用逆差除以进口，算出每个国家该加多少。经济学家指出公式里的弹性用错了。平均税率一度跳到近百年最高；2026年初，最高法院判定所依据的那部法律不能用来加关税。|

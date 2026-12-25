@@ -1,0 +1,25 @@
+pin|分工|1776|亚当·斯密|典|理|xunzi||>生|一个人一天做不了几枚别针，十个人分成十几道工序，一天能做四万八千枚。《国富论》从这里开头。|division of labor/specialization
+xunzi|农夫不必造瓦|-300|《孟子》《荀子》|古|理||||孟子问许行：你的帽子、锅、犁都自己做吗？荀子说：一人之身，百工之所成。分工的道理，战国时已经讲得很明白。|
+moncost|垄断加价|1838|古诺|新|模|demand||数|只有一家卖，就少卖一点、卖贵一点，直到多卖一单位的进账正好抵上成本。|monopoly/monopolist/markup/markups
+antit|反托拉斯|1890|谢尔曼参议员等|制|策|moncost||法,政|标准石油控制了美国约九成的炼油。国会立法：合谋限制贸易是犯罪。经济学家当时多半不赞成。|antitrust/competition policy/cartel/cartels
+pigdis|价格歧视|1920|庇古|新|模|moncost,surplus|||同一趟航班，邻座付的钱可能是你的三倍。能分清谁肯多付，就能让每个人都付到心疼为止。|price discrimination/personalized pricing
+monocomp|垄断竞争|1933|张伯伦、琼·罗宾逊|新|模|moncost,scissors|||每家理发店都有一点点垄断，因为别人和它不完全一样。真实世界多半在完全竞争和垄断的中间。|monopolistic competition/product differentiation/differentiated product
+hotel|霍特林的海滩|1929|霍特林|新|模|cournot||地|两个卖冰的，最后都挪到沙滩正中间，背靠背。店铺扎堆、政党趋同，都用得上这个道理。|spatial competition/hotelling
+schump|创造性破坏|1942|熊彼特|制|理|marxacc,entre|pareto||要紧的不是同行降价一成，而是有人造出了汽车，马车整行没了。垄断利润，正是创新的诱饵。|creative destruction/business dynamism
+entre|企业家|1911|熊彼特|制|理|||社|把旧东西重新拼起来的人：新产品、新方法、新市场。他打破了平静，经济才有发展可言。|entrepreneur/entrepreneurs/entrepreneurship
+arrowinn|发明的困境|1962|阿罗|论|理|games|schump||知识给别人看了就卖不出去，不给看又没人敢买。所以市场对研究总是投得太少。|innovation/research and development/r&d
+natmon|自然垄断与管制|1970|卡恩|制|策|moncost|||自来水管没必要铺两套。只许一家干，就得有人管它的价；管得按成本定价，它就没心思省成本了。|natural monopoly/rate of return regulation/price cap/regulated firm
+captur|管制俘获|1971|施蒂格勒|芝|理|natmon,olson|antit|政|管制是谁要来的？常常是被管的那个行业自己。它挡住的不是涨价，是新来的对手。|regulatory capture/interest group/lobbying
+contest|可竞争市场|1982|鲍莫尔、潘扎、威利格|论|模|moncost,bertr|antit||只要进出自由，哪怕只有一家，也得老老实实定价，因为随时有人能冲进来捞一把。|contestable/barriers to entry/entry barriers
+dixitst|多样性偏好模型|1977|迪克西特、斯蒂格利茨|论|模|monocomp||数|把“东西种类多一点更好”写成一条好算的公式。后来贸易、增长、地理和宏观，都从这里借零件。|love of variety/product variety/dixit-stiglitz
+tirole|新产业组织与管制设计|1986|拉丰、梯若尔|论|模|natmon,revelp,subgame,myersona|captur||管制者不知道企业的真实成本，就拿几份合同让它自己挑。每个行业该怎么管，得分开算。|optimal regulation/procurement
+blp|需求估计|1995|贝里、莱文索恩、帕克斯|证|法|logit,hedon,simeq,cournot||统|用汽车的销量和价格，倒推出每个车型该加多少价。今天审查合并案，几乎都从这套办法出发。|demand estimation/merger simulation/merger/mergers
+network|网络外部性|1985|卡茨、夏皮罗|论|模|dixitst,schell||计|第一部电话没用，第一亿部很有用。你用不用，取决于别人用不用，所以先跑一步的可能通吃。|network externality/network externalities/network effect/network effects
+lockin|锁定与路径依赖|1985|戴维、阿瑟|制|争|network|pareto|史,物|键盘的字母为什么这样排？不是因为它最好，是因为它先来。一点偶然，可能一直留下去。这个例子本身也有人反驳。|path dependence/lock-in/switching cost/switching costs
+twoside|双边市场|2003|罗歇、梯若尔|论|模|network,pigdis,search||计|信用卡、网约车、搜索：一边免费，另一边付钱。只看其中一边的价格，会得出完全错误的结论。|two-sided market/two-sided markets/platform/platforms
+arrowrep|颠覆者的替代效应|2019|坎宁安、埃德勒、马|证|律|arrowinn,schump,captur|||大药厂买下小公司，有时是为了把新药掐死，好保住自己的老药。这叫“杀手并购”。|killer acquisition/killer acquisitions/start-up acquisition
+markupr|加价率上升|2020|德洛克尔、埃克豪特|证|律|moncost,blp,schump|scissors||按他们的算法，美国企业的平均加价从1980年的两成一，涨到了六成一。算法本身吵得很厉害。|rise of market power/aggregate market power/market power/market concentration
+superst|明星企业|1981|罗森|芝|模|elastic,pigdis,roy|||唱得好一点点的歌手，赚走了几乎全部的钱，因为唱片可以无限复制。技术越能放大，头部越大。|superstar/superstars
+algo|算法合谋|2020|卡尔瓦诺等|证|律|folk,cournot,bertr|antit|计|让几个自己学习的定价程序在一起跑，没人教，它们学会了一起抬价，还会惩罚降价的。|algorithmic pricing/algorithmic collusion/pricing algorithm
+bloom|管理是一种技术|2007|布卢姆、范里南|证|律|solow,entre,resid|||同一行业里，管得好和管得差的工厂，生产率能差一倍。给印度纺织厂做免费咨询，一年多产出近两成。|management practices/firm productivity/productivity dispersion
+gvcfac|规模经济|1890|马歇尔|新|理|pin|||做得越多，单位成本越低。那为什么没有一家企业吞掉整个世界？他用“外部经济”绕开了这个麻烦。|economies of scale/increasing returns/scale economies/returns to scale
